@@ -254,7 +254,7 @@ Matrix::setAllValues(double val)
 }
 
 double
-Matrix::getValue(int i,int j)
+Matrix::getValue(int i,int j) const
 {
 	double val=gsl_matrix_get(matrix, i, j);
 	return val;

@@ -29,22 +29,13 @@ using namespace std;
 #include "MetaLearner.H"
 #include "Framework.H"
 
-Framework::Framework()
-{
-    epsThreshold=-1;
-}
-
-Framework::~Framework()
-{
-}
-
 Error::ErrorCode
 Framework::init(int argc, char** argv)
 {
     int optret='-';
     opterr=1;
     int oldoptind=optind;
-    while(optret=getopt(argc,argv,"f:x:p:t:l:i:d:n:b:q:")!=-1)
+    while(optret=getopt(argc,argv,"f:x:p:t:l:i:d:n:b:q:m:")!=-1)
     {
         if(optret=='?')
         {
@@ -90,6 +81,11 @@ Framework::init(int argc, char** argv)
             case 'l':
             {
                 metaLearner.setRegulatorList(my_optarg);
+                break;
+            }
+            case 'm':
+            {
+                metaLearner.setModulesPath(my_optarg);
                 break;
             }
             case 'i':

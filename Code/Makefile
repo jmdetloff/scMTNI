@@ -1,5 +1,5 @@
 LFLAG = -lgsl -lgslcblas 
-SRC = Framework.C MetaLearner.C MetaMove.C SpeciesDataManager.C SpeciesDistance.C common/Error.C common/SlimFactor.C common/VariableManager.C common/Matrix.C common/PotentialManager.C common/Utils.C common/Variable.C
+SRC = Framework.C MetaLearner.C MetaMove.C ModuleManager.C SpeciesDataManager.C SpeciesDistance.C common/Error.C common/SlimFactor.C common/VariableManager.C common/Matrix.C common/PotentialManager.C common/Utils.C common/Variable.C common/ModulesReader.C common/DistanceManager.C
 
 INCLPATH = common/
 

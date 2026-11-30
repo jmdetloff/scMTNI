@@ -12,11 +12,13 @@
  *   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  *   */
 
+#include <algorithm>
 #include <cassert>
 #include <iostream>
 #include <cstring>
 #include <math.h>
 #include <fstream>
+#include <memory>
 #include <gsl/gsl_blas.h>
 #include <gsl/gsl_vector.h>
 #include <gsl/gsl_matrix.h>
@@ -33,16 +35,12 @@ using namespace std::chrono;
 
 PotentialManager::PotentialManager()
 {
-    meanMat = NULL;
     covMat = NULL;
     sampleCount = 0;
 }
 
 PotentialManager::~PotentialManager()
 {
-	if (meanMat != NULL) {
-        delete meanMat;
-    }
     if (covMat != NULL) {
         delete covMat;
     }
@@ -83,6 +81,7 @@ PotentialManager::loadEvidenceFromTable(string fileName, const vector<string>& v
 
     vMgr = new VariableManager;
     Matrix data(varCount, sampleCount);
+    data.setAllValues(0.0);
 
     // Load sample data into matrix, and variables into VariableManager
 
@@ -106,27 +105,31 @@ PotentialManager::loadEvidenceFromTable(string fileName, const vector<string>& v
         }
     }
 
-    // Store means and covariances.
+    for (int gene = 0; gene < varCount; gene++) {
+        double mean = data.RowMean(gene);
+        for (int sample = 0; sample < sampleCount; sample++) {
+            data.setValue(data.getValue(gene, sample) - mean, gene, sample);
+        }
+    }
 
-    meanMat = new Matrix(varCount, 1);
-    meanMat->setAllValues(0);
+    distanceManager = new DistanceManager;
+    distanceManager->initDistances(data);
+
+    // Store covariances.
 
     covMat = new Matrix(varCount, varCount);
     covMat->setAllValues(-1);
 
     for (int i = 0; i < varCount; i++) {
-        double vMean = data.RowMean(i);
-        meanMat->setValue(vMean, i, 0);
 
-        double ssd = data.vectorMultiply(i, vMean, i, vMean);
+        double ssd = data.vectorMultiply(i, 0, i, 0);
 
         //add 1e-10 to avoid singularity issues:
         double variance = ssd / (sampleCount - 1.0) + 1e-10;
         covMat->setValue(variance, i, i);
 
         for(int j = i + 1; j < varCount; j++) {
-            double uMean = meanMat->getValue(j, 0);
-            double ssd = data.vectorMultiply(i, vMean, j, uMean);
+            double ssd = data.vectorMultiply(i, 0, j, 0);
             double var = ssd / (sampleCount - 1.0);
             covMat->setValue(var, j, i);
             covMat->setValue(var, i, j);
@@ -140,6 +143,12 @@ VariableManager*
 PotentialManager::getVariableManager()
 {
     return vMgr;
+}
+
+DistanceManager*
+PotentialManager::getDistanceManager()
+{
+    return distanceManager;
 }
 
 void
@@ -314,7 +323,7 @@ PotentialManager::dumpVarMB(SlimFactor* sFactor, ofstream& oFile)
 
     vector<int> mbVars(sFactor->mergedMB.begin(), sFactor->mergedMB.end());
 
-    Matrix* covariance = createMBCovarianceMatrix(sFactor, mbVars);
+    Matrix* covariance = createMBCovarianceMatrix(sFactor->fId, mbVars);
     Matrix* mbcov = covariance->getSubMatrix(0, 0, mbsize, mbsize);
     Matrix* mbmargvar = covariance->getSubMatrix(mbsize, 0, 1, mbsize);
     Matrix* covInv = mbcov->invMatrix();
@@ -345,11 +354,11 @@ PotentialManager::computePotentialMBCovMean(SlimFactor* sFactor, double& mbcondV
 
     vector<int> mbVars(sFactor->mergedMB.begin(), sFactor->mergedMB.end());
 
-    Matrix* covariance = createMBCovarianceMatrix(sFactor, mbVars);
+    Matrix* covariance = createMBCovarianceMatrix(sFactor->fId, mbVars);
 
     int vId = sFactor->fId;
     mbcondVar = covMat->getValue(vId, vId);
-    mbbias = meanMat->getValue(vId, 0);
+    mbbias = 0;
 
     Matrix* mbcov = covariance->getSubMatrix(0, 0, mbsize, mbsize);
     Matrix* mbmargvar = covariance->getSubMatrix(mbsize, 0, 1, mbsize);
@@ -362,8 +371,6 @@ PotentialManager::computePotentialMBCovMean(SlimFactor* sFactor, double& mbcondV
         double bVal = mbmargvar->getValue(0, i);
         mbcondVar = mbcondVar - (conditionalWeight * bVal);
         mbcondMean_Vect[varID] = conditionalWeight;
-        double cVal = meanMat->getValue(varID, 0);
-        mbbias = mbbias - (cVal * conditionalWeight);
     }
 
     delete covariance;
@@ -385,18 +392,39 @@ PotentialManager::computeJointLL(int dim, double determinant)
 double
 PotentialManager::computeUnivariateLL(int id)
 {
-    double mean = meanMat->getValue(id, 0);
     double variance = covMat->getValue(id, id);
     double pll = -0.5 * (sampleCount - 1.0) - 0.5 * log(2.0 * M_PI * variance) * sampleCount;
     return pll;
 }
 
+double
+PotentialManager::computeLL(int targetID, const vector<int>& parentIDs)
+{
+    if (parentIDs.empty()) {
+        return computeUnivariateLL(targetID);
+    }
+
+    int parentCount = parentIDs.size();
+    unique_ptr<Matrix> covariance(createMBCovarianceMatrix(targetID, parentIDs));
+    unique_ptr<Matrix> parentCovariance(covariance->getSubMatrix(0, 0, parentCount, parentCount));
+    unique_ptr<Matrix> targetParentCovariance(covariance->getSubMatrix(parentCount, 0, 1, parentCount));
+    unique_ptr<Matrix> parentCovarianceInverse(parentCovariance->invMatrix());
+    unique_ptr<Matrix> weights(targetParentCovariance->multiplyMatrix(parentCovarianceInverse.get()));
+
+    double conditionalVariance = covMat->getValue(targetID, targetID);
+    for (int i = 0; i < parentCount; ++i) {
+        conditionalVariance -= weights->getValue(0, i) * targetParentCovariance->getValue(0, i);
+    }
+
+    conditionalVariance = std::max(conditionalVariance, 1e-5);
+    return -0.5 * ((sampleCount - 1) + sampleCount * log(2 * M_PI) + sampleCount * log(conditionalVariance));
+}
+
 Matrix*
-PotentialManager::createMBCovarianceMatrix(SlimFactor* factor, vector<int>& mbVars)
+PotentialManager::createMBCovarianceMatrix(int childID, const vector<int>& mbVars)
 {
     int parentCount = mbVars.size();
     int varCount = parentCount + 1;
-    int childID = factor->fId;
     int childIndex = varCount - 1;
     Matrix* covariance = new Matrix(varCount, varCount);
     for(int i = 0; i < parentCount; i++) {

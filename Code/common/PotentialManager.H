@@ -9,6 +9,7 @@
 #include <vector>
 #include <unordered_map>
 #include "Matrix.H"
+#include "DistanceManager.H"
 
 using namespace std;
 
@@ -23,8 +24,10 @@ class PotentialManager
 
         void loadEvidenceFromTable(string fileName, const vector<string>& variableList);
         VariableManager* getVariableManager();
+        DistanceManager* getDistanceManager();
 
         double computeUnivariateLL(int);
+        double computeLL(int targetID, const vector<int>& parentIDs);
 
         void computeLLs(int factorID, vector<int>& existingParents, vector<int>&candidateParents, unordered_map<int, double>&scores);
 
@@ -35,11 +38,11 @@ class PotentialManager
     private:
         void computeSingleParentLLs(int factorID, int sampleSize, vector<int>&candidateParents, unordered_map<int, double>&scores);
         double computeJointLL(int dim, double determinant);
-        Matrix* createMBCovarianceMatrix(SlimFactor* factor, vector<int>& mbVars);
+        Matrix* createMBCovarianceMatrix(int targetID, const vector<int>& mbVars);
 
-        Matrix* meanMat;
         Matrix* covMat;
         int sampleCount;
         VariableManager* vMgr;
+        DistanceManager* distanceManager;
 };
 #endif

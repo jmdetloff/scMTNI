@@ -1,0 +1,300 @@
+ --	Anc1=1	Anc2=1	Anc3=2	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster7=3
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster6=1	cluster7=1
+c1_4143415431	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=4	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_414354523130	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=8	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_41435933	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster7=1
+c1_41443030303039302e32	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=6	cluster10=1	cluster7=1
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster10=2	cluster7=1
+c1_414750415435	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_414c4448354131	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster3=0	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=4
+c1_414e4150433135	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=4	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_41503030313137312e31	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster3=3	cluster2=3	cluster6=3	cluster9=3	cluster10=3	cluster7=5
+c1_4152	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster7=1
+c1_415249443441	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster1=2	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_41524c313342	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=0	cluster3=0	cluster2=0	cluster6=0	cluster9=0	cluster10=0	cluster7=0
+c1_41524c36495031	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_4152524232	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=5	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_415450314231	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=9	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster6=1	cluster7=1
+c1_423447414c5431	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster6=1	cluster9=4	cluster7=1
+c1_42415a3142	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=9	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_42425339	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=3	Anc7=3	cluster8=1	cluster2=4	cluster6=1	cluster9=3	cluster7=3
+c1_4249434431	Anc1=8	Anc2=8	Anc3=8	Anc4=8	Anc5=8	Anc6=8	Anc7=8	cluster8=0	cluster3=8	cluster2=8	cluster6=8	cluster9=8	cluster10=1	cluster7=8
+c1_4331306f72663130	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster7=1
+c1_4331316f72663330	Anc1=8	Anc2=8	Anc3=8	Anc4=8	Anc5=0	Anc6=0	Anc7=0	cluster8=8	cluster2=8	cluster6=0	cluster9=0	cluster10=0	cluster7=0
+c1_4331316f72663733	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster6=1	cluster9=6	cluster10=1	cluster7=1
+c1_4331326f72663433	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=1	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_4331366f72663436	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=4	cluster7=1
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster6=1	cluster7=1
+c1_43376f72663733	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_43386f72663539	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster1=0	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_43396f7266313432	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_43396f72663431	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_4341434e41324434	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=4
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster6=1	cluster7=1
+c1_43434443383842	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster2=1	cluster1=4	cluster6=4	cluster9=8	cluster7=4
+c1_434353455232	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_43443334	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_434443313233	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_43444839	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=3	Anc7=3	cluster8=1	cluster7=0
+c1_43444b35	Anc1=2	Anc2=9	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=2	cluster3=9	cluster2=9	cluster1=9	cluster6=9	cluster9=9	cluster10=9	cluster7=4
+c1_43444b4e3143	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=2	cluster7=4
+ --	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster6=3	cluster9=3	cluster10=5
+c1_4345425047	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_4345503633	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=0	cluster2=9	cluster1=2	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_43485031	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=3	Anc7=3	cluster8=1	cluster2=1	cluster1=6	cluster6=1	cluster9=3	cluster10=3	cluster7=3
+c1_434943	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster1=4	cluster6=4	cluster9=4	cluster10=2	cluster7=4
+c1_434b4c46	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_434c4543313141	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=9	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_434e4f5436	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster2=3	cluster6=3	cluster10=3	cluster7=3
+c1_434e4f5437	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_434f505a31	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_434f583230	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=4	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster6=1	cluster7=1
+c1_43544e4e4431	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster3=4	cluster2=2	cluster6=4	cluster9=4	cluster10=4	cluster7=4
+c1_444341463133	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=9	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_44454b	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_444852533132	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_4448583332	Anc1=8	Anc2=8	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=8	cluster3=8	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_44495333	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_444e414a433132	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_444e4d5431	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_444f54314c	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster3=4	cluster2=2	cluster6=4	cluster9=4	cluster10=4	cluster7=4
+c1_44504631	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	cluster8=1	cluster2=1	cluster6=1
+c1_4453435233	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=5	cluster2=5	cluster1=0	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_445553503232	Anc1=3	Anc2=3	Anc3=3	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=3	cluster3=3	cluster2=3	cluster1=2	cluster6=2	cluster9=2	cluster10=2	cluster7=0
+c1_45424e4131425032	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=6	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_4543534954	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=6	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_45464e4133	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster6=1	cluster7=1
+c1_45494632414b34	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_4549463542	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_454e505035	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster7=1
+c1_4550445231	Anc1=8	Anc2=8	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=8	cluster3=8	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	cluster6=1
+c1_4552434332	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=9	cluster3=5	cluster2=5	cluster1=0	cluster6=5	cluster9=5	cluster10=5	cluster7=3
+c1_45524d4150	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster6=4	cluster7=4
+c1_455a4831	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=2
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster6=1	cluster9=4	cluster7=1
+c1_46414d383344	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster6=2	cluster10=4	cluster7=2
+c1_4641525342	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster1=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_4642584f35	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=9	cluster3=4	cluster2=0	cluster6=0	cluster9=3	cluster10=0	cluster7=0
+c1_464553	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_464b42503135	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster1=1	cluster6=2	cluster10=1	cluster7=0
+c1_464b425037	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=9	cluster3=6	cluster2=0	cluster6=5	cluster9=0	cluster10=0	cluster7=0
+c1_464e495031	Anc1=1	Anc2=1	Anc3=1	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=1	cluster2=1	cluster6=3	cluster9=4	cluster7=3
+c1_464f534c32	Anc1=5	Anc2=5	Anc3=8	Anc4=8	Anc5=8	Anc6=8	Anc7=8	cluster8=5	cluster3=5	cluster2=8	cluster6=8	cluster9=8	cluster10=8	cluster7=1
+c1_46585231	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=2	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_46594e	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster1=7	cluster6=2	cluster9=2	cluster10=2	cluster7=0
+c1_47415443	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster2=4	cluster6=4	cluster9=4	cluster10=8	cluster7=4
+c1_47464d32	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster3=9	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=0
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster10=2	cluster7=1
+c1_474c4531	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=3
+c1_474c4934	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=5	Anc6=5	Anc7=5	cluster8=0	cluster3=6	cluster2=0	cluster1=1	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_474c53	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster3=3	cluster2=3	cluster6=3	cluster9=4	cluster10=5	cluster7=3
+c1_474e414933	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_47504e33	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_4754463249	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster6=1	cluster7=1
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster6=1	cluster10=1	cluster7=1
+c1_4844484433	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=0	cluster3=0	cluster2=0	cluster1=1	cluster6=5	cluster9=3	cluster10=0	cluster7=0
+c1_48454154523542	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=3	Anc7=3	cluster8=1	cluster2=1	cluster6=1	cluster9=3	cluster10=3	cluster7=3
+c1_4845425032	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_48455331	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	cluster8=1	cluster2=1	cluster6=1
+c1_48494e4650	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=9	Anc7=9	cluster8=1	cluster3=2	cluster2=1	cluster6=1	cluster9=9	cluster10=9	cluster7=9
+c1_4849535433483241	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster10=2	cluster7=1
+c1_484956455033	Anc1=8	Anc2=8	Anc3=8	Anc4=8	Anc5=8	Anc6=8	Anc7=8	cluster8=8	cluster2=8	cluster6=8	cluster9=8	cluster10=8	cluster7=8
+c1_484f584137	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_4853504431	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_48544154495032	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_4856434e31	Anc1=4	Anc2=4	Anc3=4	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=4	cluster2=4	cluster1=0	cluster6=3	cluster9=1	cluster7=3
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	cluster1=6	cluster6=1
+c1_494c4632	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_494e505031	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=9	cluster3=0	cluster2=0	cluster6=0	cluster9=0	cluster10=0	cluster7=0
+c1_494e50503542	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=2	cluster6=2	cluster9=2	cluster10=6	cluster7=2
+ --	Anc1=1	Anc2=1	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster3=8	cluster2=3	cluster6=3	cluster9=3	cluster7=3
+c1_4b41543641	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=6	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_4b43544436	Anc1=1	Anc2=1	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=1	cluster2=3	cluster6=3	cluster9=4	cluster10=3	cluster7=3
+c1_4b444d3242	Anc1=6	Anc2=9	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=9	cluster2=9	cluster1=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_4b48535250	Anc1=7	Anc2=7	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=7	cluster3=9	cluster2=9	cluster1=3	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_4b49414130313936	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=1	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster7=1
+c1_4b49414131343239	Anc1=1	Anc2=4	Anc3=4	Anc4=4	Anc5=8	Anc6=8	Anc7=8	cluster8=1	cluster3=4	cluster2=2	cluster6=8	cluster9=8	cluster10=8	cluster7=8
+c1_4b4946313841	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=0
+c1_4b49463142	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=2	cluster6=2	cluster9=2	cluster7=2
+c1_4b4c48444334	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=0	cluster3=0	cluster2=0	cluster6=0	cluster9=3	cluster10=0	cluster7=0
+c1_4b4e544331	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=2	cluster6=2	cluster9=6	cluster10=4	cluster7=4
+c1_4c334d42544c33	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster3=2	cluster2=3	cluster6=2	cluster9=2	cluster10=1	cluster7=2
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster6=1	cluster7=1
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster6=1	cluster7=1
+c1_4c5442	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster3=2	cluster2=1	cluster1=2	cluster6=1	cluster7=1
+c1_4d4144324c31	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_4d414647	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=0	cluster3=6	cluster2=0	cluster6=5	cluster9=0	cluster10=0	cluster7=0
+c1_4d4150324b31	Anc1=8	Anc2=8	Anc3=8	Anc4=8	Anc5=8	Anc6=8	Anc7=8	cluster8=8	cluster3=8	cluster2=8	cluster1=8	cluster6=8	cluster9=8	cluster10=8	cluster7=8
+c1_4d4150334b3133	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=3	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_4d424433	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=9	cluster3=3	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_4d424e4c312d415331	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster7=5
+c1_4d454352	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster1=3	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_4d45443234	Anc1=4	Anc2=4	Anc3=6	Anc4=6	Anc5=6	Anc6=6	Anc7=6	cluster8=4	cluster3=4	cluster2=6	cluster6=6	cluster9=6	cluster10=6	cluster7=6
+c1_4d45463244	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster2=4	cluster6=4	cluster9=4	cluster10=4	cluster7=6
+c1_4d4552544b	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster6=1	cluster7=1
+c1_4d474d4531	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=5	cluster3=4	cluster2=0	cluster6=5	cluster9=0	cluster10=0	cluster7=0
+c1_4d4946	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=5	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_4d505037	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=3	cluster6=2	cluster7=0
+c1_4d50524950	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=3	Anc7=3	cluster8=5	cluster3=1	cluster2=5	cluster6=5	cluster9=3	cluster10=3	cluster7=3
+c1_4d544552464432	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_4d54465031	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=9	Anc6=9	Anc7=9	cluster8=1	cluster3=4	cluster2=4	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_4d544d523134	Anc1=6	Anc2=6	Anc3=9	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=6	cluster3=6	cluster2=9	cluster1=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_4d54524e52324c3132	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=0	cluster3=0	cluster2=0	cluster6=5	cluster9=0	cluster10=3	cluster7=0
+c1_4d5a4631	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=4	cluster8=9	cluster3=0	cluster2=0	cluster6=0	cluster9=0	cluster10=4	cluster7=4
+c1_4e414232	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=1	cluster10=1	cluster7=1
+c1_4e41525332	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_4e415350	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=6	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_4e42504631	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=1	cluster10=1	cluster7=1
+c1_4e4341504432	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=9	cluster3=0	cluster2=0	cluster6=5	cluster9=0	cluster10=0	cluster7=0
+c1_4e4341504433	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=9	cluster3=6	cluster2=0	cluster6=0	cluster9=0	cluster10=0	cluster7=0
+c1_4e454b33	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=4	cluster6=1	cluster9=1	cluster10=6	cluster7=1
+c1_4e464958	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster2=2	cluster6=1	cluster9=4	cluster10=8	cluster7=4
+c1_4e4d4533	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=5	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_4e4f564131	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster2=3	cluster6=3	cluster7=3
+c1_4e514f32	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_4e52314432	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=2	cluster6=2	cluster7=2
+c1_4e52344131	Anc1=7	Anc2=7	Anc3=7	Anc4=6	Anc5=6	Anc6=6	Anc7=6	cluster8=7	cluster3=7	cluster2=7	cluster6=6	cluster9=6	cluster10=6	cluster7=6
+c1_4e55504c32	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_4f4754	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+ --	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster2=4	cluster6=4	cluster9=4	cluster10=4	cluster7=4
+c1_5041495032	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster1=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_50414b31	Anc1=6	Anc2=9	Anc3=6	Anc4=6	Anc5=6	Anc6=6	Anc7=6	cluster8=6	cluster3=9	cluster2=6	cluster1=8	cluster6=6	cluster9=6	cluster10=6	cluster7=6
+c1_50414b31495031	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=0	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_50414b34	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster3=3	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=4
+c1_5041504f4c47	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=2
+c1_504150535331	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_5041524b37	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster1=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_50425833	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster6=2	cluster9=2	cluster10=4	cluster7=2
+c1_5044453444	Anc1=6	Anc2=6	Anc3=6	Anc4=6	Anc5=6	Anc6=6	Anc7=6	cluster8=6	cluster3=6	cluster2=6	cluster6=6	cluster9=6	cluster10=1	cluster7=6
+c1_50444c494d31	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=8	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_50454c4f	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster1=1	cluster6=2	cluster9=2	cluster10=2	cluster7=2
+c1_5045583133	Anc1=8	Anc2=8	Anc3=8	Anc4=8	Anc5=0	Anc6=0	Anc7=0	cluster8=8	cluster3=8	cluster2=8	cluster6=0	cluster9=0	cluster10=3	cluster7=0
+c1_504943414c4d	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster3=0	cluster2=2	cluster1=1	cluster6=2	cluster9=2	cluster10=2	cluster7=2
+c1_504950344b3242	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster10=2	cluster7=1
+c1_504c4b31	Anc1=6	Anc2=6	Anc3=6	Anc4=6	Anc5=6	Anc6=6	Anc7=6	cluster8=6	cluster3=0	cluster2=6	cluster6=6	cluster9=6	cluster10=1	cluster7=6
+c1_504c524731	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=6	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_504f4c45	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=9	cluster3=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_504f4c523246	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=8	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_504f4c52324c	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=6	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster7=1
+c1_5050415241	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=1	cluster10=1	cluster7=1
+c1_505046494131	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster3=8	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=2
+c1_5050494c33	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster1=1	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster6=1	cluster7=1
+c1_50505031523942	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=4	cluster10=1	cluster7=1
+c1_505050324342	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=0	cluster3=6	cluster2=0	cluster6=0	cluster9=0	cluster10=0	cluster7=0
+c1_50505032523541	Anc1=8	Anc2=8	Anc3=8	Anc4=8	Anc5=0	Anc6=0	Anc7=0	cluster8=8	cluster3=8	cluster2=8	cluster6=0	cluster9=3	cluster10=0	cluster7=0
+c1_50505032523545	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=6	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_5051425031	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=8	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+ --	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster6=2	cluster7=2
+c1_5052523131	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=1	cluster2=4	cluster6=4	cluster9=4	cluster10=2	cluster7=6
+c1_5052524734	Anc1=3	Anc2=3	Anc3=9	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=3	cluster3=3	cluster2=9	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_50535450495031	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster1=6	cluster6=1	cluster9=1	cluster7=1
+c1_505452484431	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_5241423130	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_5241423230	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=8	Anc6=8	Anc7=8	cluster8=4	cluster2=4	cluster6=8	cluster9=8	cluster7=1
+c1_5241423542	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=9	cluster3=0	cluster2=0	cluster1=1	cluster6=5	cluster9=0	cluster10=0	cluster7=0
+c1_5241443531	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=5	cluster10=7	cluster7=9
+c1_52414631	Anc1=8	Anc2=8	Anc3=8	Anc4=8	Anc5=0	Anc6=0	Anc7=0	cluster8=8	cluster3=8	cluster2=8	cluster1=8	cluster6=5	cluster9=3	cluster10=0	cluster7=0
+c1_5241503147415032	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster7=1
+c1_5242425035	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster3=4	cluster2=4	cluster6=1	cluster9=4	cluster10=4	cluster7=4
+c1_52424c31	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=9	cluster3=6	cluster2=0	cluster6=0	cluster9=0	cluster10=0	cluster7=0
+c1_52465833	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster6=2	cluster9=2	cluster10=2	cluster7=2
+c1_52475332	Anc1=7	Anc2=7	Anc3=7	Anc4=6	Anc5=6	Anc6=6	Anc7=6	cluster8=7	cluster3=7	cluster2=7	cluster1=6	cluster6=6	cluster9=6	cluster10=6	cluster7=6
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster6=1	cluster7=1
+c1_524e415345483243	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+ --	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster7=2
+c1_525031312d3130354e31342e31	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster3=2	cluster2=1	cluster6=1	cluster10=2	cluster7=1
+c1_525031312d3331354f362e31	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster7=1
+c1_525031312d3333324831342e32	Anc1=8	Anc2=8	Anc3=8	Anc4=8	Anc5=0	Anc6=0	Anc7=0	cluster8=8	cluster3=8	cluster2=8	cluster6=0	cluster9=3	cluster10=0	cluster7=0
+ --	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=3	Anc7=3	cluster7=3
+c1_525031312d34343342372e31	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=-1	cluster8=1	cluster6=1	cluster9=1
+c1_525031312d3437354e32322e34	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster3=3	cluster2=3	cluster6=3	cluster9=3	cluster10=2	cluster7=3
+c1_525031312d3533394c31302e33	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster6=1	cluster7=1
+c1_525031312d373750362e32	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=1	cluster7=1
+c1_525047524950314c	Anc1=4	Anc2=4	Anc3=4	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=4	cluster2=4	cluster6=3	cluster10=5	cluster7=3
+c1_52505341503538	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=5	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_52585241	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster10=6	cluster7=1
+c1_5341464232	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=9	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_53435032	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster1=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_53444343414733	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=4	cluster10=1	cluster7=1
+ --	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster2=1	cluster6=1	cluster7=1
+c1_53454349534250324c	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=4	cluster6=2	cluster9=4	cluster10=2	cluster7=0
+c1_53465051	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_534b49	Anc1=6	Anc2=6	Anc3=6	Anc4=6	Anc5=6	Anc6=6	Anc7=6	cluster8=6	cluster3=2	cluster2=6	cluster6=6	cluster9=6	cluster10=6	cluster7=6
+c1_534b494c	Anc1=6	Anc2=6	Anc3=6	Anc4=6	Anc5=6	Anc6=6	Anc7=6	cluster8=6	cluster3=6	cluster2=6	cluster6=6	cluster9=6	cluster10=6	cluster7=6
+c1_534b5032	Anc1=8	Anc2=8	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=8	cluster3=8	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_534c4331394131	Anc1=4	Anc2=4	Anc3=6	Anc4=6	Anc5=6	Anc6=6	Anc7=6	cluster8=4	cluster3=4	cluster2=6	cluster6=6	cluster9=6	cluster10=6	cluster7=6
+c1_534c433335453242	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster3=3	cluster2=3	cluster6=3	cluster9=4	cluster10=3	cluster7=5
+c1_534d4737	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=4	Anc7=4	cluster8=0	cluster2=0	cluster6=0	cluster9=4	cluster10=4	cluster7=4
+c1_534d55524632	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=0
+c1_534e41504333	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster2=3	cluster6=3	cluster9=4	cluster10=3	cluster7=3
+c1_534e5837	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster3=2	cluster2=1	cluster6=1	cluster7=1
+c1_535247415032	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster6=2	cluster7=2
+c1_53525031342d415331	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster2=3	cluster1=4	cluster6=3	cluster9=3	cluster10=3	cluster7=3
+c1_5353504e	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster2=1	cluster6=4	cluster9=4	cluster10=8	cluster7=4
+c1_53543647414c4e414336	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster3=8	cluster2=3	cluster6=2	cluster9=2	cluster10=2	cluster7=4
+c1_5354415436	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=8	Anc7=8	cluster8=0	cluster3=0	cluster2=0	cluster1=1	cluster6=0	cluster9=8	cluster10=8	cluster7=8
+c1_53544b3338	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=0	cluster8=9	cluster2=0	cluster6=0	cluster9=0	cluster10=0	cluster7=0
+c1_535550543348	Anc1=0	Anc2=0	Anc3=0	Anc4=0	Anc5=0	Anc6=0	Anc7=4	cluster8=5	cluster2=0	cluster6=0	cluster9=3	cluster10=8	cluster7=4
+c1_535741503730	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_53594b	Anc1=3	Anc2=3	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=3	cluster3=3	cluster2=9	cluster1=2	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_53594e47415031	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=1	cluster7=1
+c1_53594e4a32	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=4	cluster7=1
+c1_535950	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster7=1
+c1_5441463135	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=0	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_544152425031	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_5442434b	Anc1=1	Anc2=1	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=1	cluster2=3	cluster6=3	cluster9=3	cluster10=3	cluster7=3
+c1_54424c3158	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster2=4	cluster6=1	cluster7=4
+c1_5442504c31	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=0	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_5446445031	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=9	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_544d454d323539	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=6	cluster2=9	cluster1=1	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_544d454d333842	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=9	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_544d504f	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+ --	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster2=4	cluster6=4	cluster9=4	cluster10=3	cluster7=4
+c1_545241464431	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=0
+c1_5452494d3136	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster3=8	cluster2=2	cluster6=2	cluster9=2	cluster10=4	cluster7=2
+c1_5452494d3639	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster2=3	cluster1=3	cluster6=3	cluster9=3	cluster7=3
+c1_5452494d39	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster7=1
+c1_5452505331	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster10=2	cluster7=1
+c1_5452505632	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=5	cluster2=5	cluster1=0	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_5452524150	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster2=4	cluster6=4	cluster9=4	cluster10=4	cluster7=4
+c1_554c4b34	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster2=2	cluster6=2	cluster9=2	cluster10=6	cluster7=0
+c1_554e433530	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=0	cluster2=9	cluster1=3	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_5553503436	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster3=3	cluster2=3	cluster6=3	cluster9=3	cluster10=5	cluster7=3
+c1_56494c4c	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster3=3	cluster2=2	cluster6=2	cluster9=6	cluster10=2	cluster7=4
+c1_565053333743	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster7=1
+c1_565349473130	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=3	Anc7=3	cluster8=1	cluster2=1	cluster6=1	cluster10=5	cluster7=3
+c1_594541545332	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster6=2	cluster9=6	cluster10=2	cluster7=0
+c1_5a42544232	Anc1=4	Anc2=4	Anc3=8	Anc4=8	Anc5=8	Anc6=8	Anc7=8	cluster8=4	cluster3=4	cluster2=8	cluster6=8	cluster9=8	cluster10=6	cluster7=8
+c1_5a465031	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=3	cluster6=2	cluster9=2	cluster10=1	cluster7=2
+c1_5a46503238	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster6=1	cluster7=1
+c1_5a465033364c32	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=8	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_5a46503639	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster10=1	cluster7=2
+ --	Anc1=1	Anc2=1	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster7=3
+c1_5a4d594e443131	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster3=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_5a4e46313231	Anc1=4	Anc2=4	Anc3=4	Anc4=4	Anc5=4	Anc6=4	Anc7=4	cluster8=4	cluster3=4	cluster2=4	cluster6=4	cluster9=4	cluster10=4	cluster7=4
+c1_5a4e46313431	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=1	cluster10=1	cluster7=1
+ --	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster7=2
+c1_5a4e46333834	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=5	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_5a4e46333934	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=6	cluster2=9	cluster1=1	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_5a4e46333935	Anc1=8	Anc2=8	Anc3=8	Anc4=8	Anc5=8	Anc6=8	Anc7=8	cluster8=8	cluster3=8	cluster2=8	cluster6=8	cluster9=8	cluster10=8	cluster7=8
+c1_5a4e46343239	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster3=8	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=0
+c1_5a4e463434	Anc1=5	Anc2=5	Anc3=5	Anc4=5	Anc5=5	Anc6=5	Anc7=5	cluster8=4	cluster3=1	cluster2=5	cluster6=5	cluster9=5	cluster10=5	cluster7=5
+c1_5a4e46343435	Anc1=1	Anc2=1	Anc3=1	Anc4=1	Anc5=1	Anc6=1	Anc7=1	cluster8=1	cluster2=1	cluster6=1	cluster9=1	cluster10=1	cluster7=1
+c1_5a4e46353132	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster3=3	cluster2=3	cluster6=3	cluster9=3	cluster10=5	cluster7=3
+c1_5a4e46353830	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=7	cluster6=7	cluster9=7	cluster10=7	cluster7=9
+c1_5a4e46353837	Anc1=1	Anc2=1	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=1	cluster2=2	cluster6=2	cluster10=2	cluster7=0
+c1_5a4e46353935	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster3=0	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=2
+c1_5a4e46363532	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=2	cluster8=2	cluster3=9	cluster2=2	cluster6=2	cluster9=2	cluster10=2	cluster7=2
+c1_5a4e46363638	Anc1=2	Anc2=2	Anc3=2	Anc4=2	Anc5=2	Anc6=2	Anc7=4	cluster8=2	cluster2=2	cluster6=2	cluster9=2	cluster10=4	cluster7=4
+c1_5a4e46373036	Anc1=7	Anc2=7	Anc3=7	Anc4=7	Anc5=7	Anc6=7	Anc7=7	cluster8=7	cluster3=7	cluster2=7	cluster1=6	cluster6=7	cluster9=7	cluster10=7	cluster7=7
+c1_5a4e46373541	Anc1=6	Anc2=6	Anc3=9	Anc4=9	Anc5=9	Anc6=9	Anc7=9	cluster8=6	cluster3=6	cluster2=9	cluster6=9	cluster9=9	cluster10=9	cluster7=9
+c1_5a4e463931	Anc1=3	Anc2=3	Anc3=3	Anc4=3	Anc5=3	Anc6=3	Anc7=3	cluster8=3	cluster3=3	cluster2=3	cluster6=3	cluster9=3	cluster10=3	cluster7=3

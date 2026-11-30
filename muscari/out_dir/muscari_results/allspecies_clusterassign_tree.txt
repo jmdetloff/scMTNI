@@ -1,0 +1,4252 @@
+OG:	1	2	7	loss=7	loss_genetree=7
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:Anc4:Anc4	3	2
+1:Anc5:Anc5	3	3
+1:Anc6:Anc6	3	3
+1:Anc7:Anc7	3	3
+1:cluster7:c8_41433039333831382e31	3	3
+
+OG:	2	0	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_41433039363737322e36	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_41433039363737322e36	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_41433039363737322e36	1	1
+
+OG:	3	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_4143415431	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4143415431	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4143415431	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4143415431	4	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4143415431	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4143415431	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4143415431	7	7
+1:cluster7:c8_4143415431	9	7
+
+OG:	4	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_414354523130	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_414354523130	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_414354523130	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_414354523130	8	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_414354523130	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_414354523130	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_414354523130	7	7
+1:cluster7:c8_414354523130	9	7
+
+OG:	5	0	10	loss=4	loss_genetree=4
+1:cluster8:c1_41435933	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_41435933	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_41435933	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_41435933	1	1
+
+OG:	6	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_41443030303039302e32	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_41443030303039302e32	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_41443030303039302e32	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_41443030303039302e32	6	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_41443030303039302e32	1	1
+1:cluster7:c8_41443030303039302e32	1	1
+
+OG:	7	1	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4144414d3232	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_4144414d3232	2	1
+1:cluster7:c8_4144414d3232	1	1
+
+OG:	8	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_414750415435	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_414750415435	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_414750415435	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_414750415435	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_414750415435	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_414750415435	9	9
+1:cluster7:c8_414750415435	9	9
+
+OG:	9	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_414c4448354131	2	2
+1:Anc2:Anc2	2	2
+1:cluster3:c2_414c4448354131	0	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_414c4448354131	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_414c4448354131	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_414c4448354131	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_414c4448354131	2	2
+1:cluster7:c8_414c4448354131	4	2
+
+OG:	10	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_414e4150433135	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_414e4150433135	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_414e4150433135	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_414e4150433135	4	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_414e4150433135	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_414e4150433135	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_414e4150433135	7	7
+1:cluster7:c8_414e4150433135	9	7
+
+OG:	11	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_41503030313137312e31	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_41503030313137312e31	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_41503030313137312e31	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_41503030313137312e31	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_41503030313137312e31	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_41503030313137312e31	3	3
+1:cluster7:c8_41503030313137312e31	5	3
+
+OG:	12	0	8	loss=6	loss_genetree=6
+1:cluster8:c1_4152	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4152	1	1
+
+OG:	13	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_415249443441	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_415249443441	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_415249443441	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_415249443441	2	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_415249443441	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_415249443441	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_415249443441	9	9
+1:cluster7:c8_415249443441	9	9
+
+OG:	14	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_41524c313342	0	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_41524c313342	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_41524c313342	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_41524c313342	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_41524c313342	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_41524c313342	0	0
+1:cluster7:c8_41524c313342	0	0
+
+OG:	15	0	14	loss=0	loss_genetree=0
+1:cluster8:c1_41524c36495031	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_41524c36495031	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_41524c36495031	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_41524c36495031	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_41524c36495031	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_41524c36495031	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_41524c36495031	7	7
+1:cluster7:c8_41524c36495031	7	7
+
+OG:	16	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_4152524232	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4152524232	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4152524232	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4152524232	5	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4152524232	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4152524232	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4152524232	7	7
+1:cluster7:c8_4152524232	9	7
+
+OG:	17	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_415450314231	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_415450314231	9	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_415450314231	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_415450314231	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_415450314231	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_415450314231	9	9
+1:cluster7:c8_415450314231	9	9
+
+OG:	18	0	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_415450384232	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_415450384232	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_415450384232	1	1
+
+OG:	19	1	10	loss=4	loss_genetree=4
+1:cluster8:c1_423447414c5431	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_423447414c5431	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_423447414c5431	4	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_423447414c5431	1	1
+
+OG:	20	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_42415a3142	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_42415a3142	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_42415a3142	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_42415a3142	9	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_42415a3142	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_42415a3142	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_42415a3142	7	7
+1:cluster7:c8_42415a3142	9	7
+
+OG:	21	2	11	loss=3	loss_genetree=3
+1:cluster8:c1_42425339	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_42425339	4	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_42425339	1	1
+1:Anc6:Anc6	3	1
+1:cluster9:c6_42425339	3	3
+1:Anc7:Anc7	3	3
+1:cluster7:c8_42425339	3	3
+
+OG:	22	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_4249434431	0	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_4249434431	8	8
+1:Anc3:Anc3	8	8
+1:cluster2:c3_4249434431	8	8
+1:Anc4:Anc4	8	8
+1:Anc5:Anc5	8	8
+1:cluster6:c5_4249434431	8	8
+1:Anc6:Anc6	8	8
+1:cluster9:c6_4249434431	8	8
+1:Anc7:Anc7	8	8
+1:cluster10:c7_4249434431	1	8
+1:cluster7:c8_4249434431	8	8
+
+OG:	23	0	10	loss=4	loss_genetree=4
+1:cluster8:c1_4331306f72663130	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4331306f72663130	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4331306f72663130	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4331306f72663130	1	1
+
+OG:	24	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_4331316f72663330	8	8
+1:Anc2:Anc2	8	8
+1:Anc3:Anc3	8	8
+1:cluster2:c3_4331316f72663330	8	8
+1:Anc4:Anc4	8	8
+1:Anc5:Anc5	0	8
+1:cluster6:c5_4331316f72663330	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4331316f72663330	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_4331316f72663330	0	0
+1:cluster7:c8_4331316f72663330	0	0
+
+OG:	25	0	14	loss=0	loss_genetree=0
+1:cluster8:c1_4331316f72663733	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4331316f72663733	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4331316f72663733	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4331316f72663733	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4331316f72663733	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4331316f72663733	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4331316f72663733	7	7
+1:cluster7:c8_4331316f72663733	7	7
+
+OG:	26	1	11	loss=3	loss_genetree=3
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4331316f72663935	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4331316f72663935	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_4331316f72663935	6	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_4331316f72663935	1	1
+1:cluster7:c8_4331316f72663935	1	1
+
+OG:	27	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4331326f72663433	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_4331326f72663433	1	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_4331326f72663433	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_4331326f72663433	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_4331326f72663433	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_4331326f72663433	5	5
+1:cluster7:c8_4331326f72663433	5	5
+
+OG:	28	1	11	loss=3	loss_genetree=3
+1:cluster8:c1_4331366f72663436	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4331366f72663436	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4331366f72663436	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_4331366f72663436	4	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4331366f72663436	1	1
+
+OG:	29	0	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_433151544e4636	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_433151544e4636	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_433151544e4636	1	1
+
+OG:	30	0	14	loss=0	loss_genetree=0
+1:cluster8:c1_43376f72663733	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_43376f72663733	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_43376f72663733	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_43376f72663733	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_43376f72663733	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_43376f72663733	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_43376f72663733	7	7
+1:cluster7:c8_43376f72663733	7	7
+
+OG:	31	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_43386f72663539	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_43386f72663539	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_43386f72663539	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_43386f72663539	0	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_43386f72663539	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_43386f72663539	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_43386f72663539	9	9
+1:cluster7:c8_43386f72663539	9	9
+
+OG:	32	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_43396f7266313432	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_43396f7266313432	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_43396f7266313432	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_43396f7266313432	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_43396f7266313432	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_43396f7266313432	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_43396f7266313432	7	7
+1:cluster7:c8_43396f7266313432	9	7
+
+OG:	33	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_43396f72663431	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_43396f72663431	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_43396f72663431	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_43396f72663431	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_43396f72663431	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_43396f72663431	5	5
+1:cluster7:c8_43396f72663431	5	5
+
+OG:	34	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_4341434e41324434	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_4341434e41324434	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_4341434e41324434	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_4341434e41324434	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_4341434e41324434	2	2
+1:cluster7:c8_4341434e41324434	4	2
+
+OG:	35	0	8	loss=6	loss_genetree=6
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4343444338	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4343444338	1	1
+
+OG:	36	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_43434443383842	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_43434443383842	1	4
+1:Anc4:Anc4	4	4
+1:cluster1:c4_43434443383842	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_43434443383842	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_43434443383842	8	4
+1:Anc7:Anc7	4	4
+1:cluster7:c8_43434443383842	4	4
+
+OG:	37	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_434353455232	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_434353455232	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_434353455232	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_434353455232	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_434353455232	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_434353455232	9	9
+1:cluster7:c8_434353455232	9	9
+
+OG:	38	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_43443334	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_43443334	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_43443334	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_43443334	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_43443334	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_43443334	7	7
+1:cluster7:c8_43443334	9	7
+
+OG:	39	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_434443313233	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_434443313233	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_434443313233	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_434443313233	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_434443313233	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_434443313233	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_434443313233	7	7
+1:cluster7:c8_434443313233	7	7
+
+OG:	40	3	8	loss=6	loss_genetree=6
+1:cluster8:c1_43444839	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:Anc6:Anc6	3	2
+1:Anc7:Anc7	3	3
+1:cluster7:c8_43444839	0	3
+
+OG:	41	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_43444b35	2	2
+1:Anc2:Anc2	9	2
+1:cluster3:c2_43444b35	9	9
+1:Anc3:Anc3	9	9
+1:cluster2:c3_43444b35	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_43444b35	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_43444b35	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_43444b35	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_43444b35	9	9
+1:cluster7:c8_43444b35	4	9
+
+OG:	42	1	9	loss=5	loss_genetree=5
+1:cluster8:c1_43444b4e3143	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_43444b4e3143	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster7:c8_43444b4e3143	4	2
+
+OG:	43	1	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	3	3
+1:Anc3:Anc3	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_4345425045	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_4345425045	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_4345425045	5	3
+
+OG:	44	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4345425047	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4345425047	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4345425047	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4345425047	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4345425047	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4345425047	7	7
+1:cluster7:c8_4345425047	9	7
+
+OG:	45	3	14	loss=0	loss_genetree=0
+1:cluster8:c1_4345503633	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_4345503633	0	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_4345503633	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_4345503633	2	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4345503633	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4345503633	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4345503633	9	9
+1:cluster7:c8_4345503633	9	9
+
+OG:	46	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_43485031	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_43485031	1	1
+1:Anc4:Anc4	1	1
+1:cluster1:c4_43485031	6	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_43485031	1	1
+1:Anc6:Anc6	3	1
+1:cluster9:c6_43485031	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_43485031	3	3
+1:cluster7:c8_43485031	3	3
+
+OG:	47	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_434943	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:Anc4:Anc4	4	4
+1:cluster1:c4_434943	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_434943	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_434943	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_434943	2	4
+1:cluster7:c8_434943	4	4
+
+OG:	48	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_434b4c46	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_434b4c46	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_434b4c46	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_434b4c46	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_434b4c46	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_434b4c46	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_434b4c46	7	7
+1:cluster7:c8_434b4c46	9	7
+
+OG:	49	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_434c4543313141	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_434c4543313141	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_434c4543313141	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_434c4543313141	9	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_434c4543313141	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_434c4543313141	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_434c4543313141	7	7
+1:cluster7:c8_434c4543313141	7	7
+
+OG:	50	0	11	loss=3	loss_genetree=3
+1:cluster8:c1_434e4f5436	3	3
+1:Anc2:Anc2	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_434e4f5436	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_434e4f5436	3	3
+1:Anc6:Anc6	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_434e4f5436	3	3
+1:cluster7:c8_434e4f5436	3	3
+
+OG:	51	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_434e4f5437	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_434e4f5437	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_434e4f5437	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_434e4f5437	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_434e4f5437	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_434e4f5437	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_434e4f5437	7	7
+1:cluster7:c8_434e4f5437	9	7
+
+OG:	52	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_434f505a31	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_434f505a31	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_434f505a31	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_434f505a31	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_434f505a31	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_434f505a31	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_434f505a31	7	7
+1:cluster7:c8_434f505a31	9	7
+
+OG:	53	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_434f583230	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_434f583230	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_434f583230	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_434f583230	4	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_434f583230	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_434f583230	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_434f583230	7	7
+1:cluster7:c8_434f583230	9	7
+
+OG:	54	0	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4354412d33383444382e3336	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4354412d33383444382e3336	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4354412d33383444382e3336	1	1
+
+OG:	55	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_43544e4e4431	4	4
+1:Anc2:Anc2	4	4
+1:cluster3:c2_43544e4e4431	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_43544e4e4431	2	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_43544e4e4431	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_43544e4e4431	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_43544e4e4431	4	4
+1:cluster7:c8_43544e4e4431	4	4
+
+OG:	56	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_444341463133	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_444341463133	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_444341463133	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_444341463133	9	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_444341463133	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_444341463133	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_444341463133	7	7
+1:cluster7:c8_444341463133	7	7
+
+OG:	57	0	14	loss=0	loss_genetree=0
+1:cluster8:c1_44454b	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_44454b	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_44454b	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_44454b	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_44454b	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_44454b	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_44454b	7	7
+1:cluster7:c8_44454b	7	7
+
+OG:	58	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_444852533132	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_444852533132	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_444852533132	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_444852533132	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_444852533132	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_444852533132	5	5
+1:cluster7:c8_444852533132	5	5
+
+OG:	59	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4448583332	8	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_4448583332	8	8
+1:Anc3:Anc3	9	8
+1:cluster2:c3_4448583332	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4448583332	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4448583332	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4448583332	9	9
+1:cluster7:c8_4448583332	9	9
+
+OG:	60	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_44495333	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_44495333	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_44495333	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_44495333	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_44495333	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_44495333	9	9
+1:cluster7:c8_44495333	9	9
+
+OG:	61	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_444e414a433132	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_444e414a433132	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_444e414a433132	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_444e414a433132	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_444e414a433132	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_444e414a433132	9	9
+1:cluster7:c8_444e414a433132	9	9
+
+OG:	62	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_444e4d5431	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_444e4d5431	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_444e4d5431	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_444e4d5431	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_444e4d5431	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_444e4d5431	7	7
+1:cluster7:c8_444e4d5431	7	7
+
+OG:	63	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_444f54314c	4	4
+1:Anc2:Anc2	4	4
+1:cluster3:c2_444f54314c	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_444f54314c	2	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_444f54314c	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_444f54314c	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_444f54314c	4	4
+1:cluster7:c8_444f54314c	4	4
+
+OG:	64	0	7	loss=3	loss_genetree=3
+1:cluster8:c1_44504631	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_44504631	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_44504631	1	1
+
+OG:	65	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_4453435233	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_4453435233	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_4453435233	5	5
+1:Anc4:Anc4	5	5
+1:cluster1:c4_4453435233	0	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_4453435233	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_4453435233	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_4453435233	5	5
+1:cluster7:c8_4453435233	5	5
+
+OG:	66	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_445553503232	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_445553503232	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_445553503232	3	3
+1:Anc4:Anc4	2	3
+1:cluster1:c4_445553503232	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_445553503232	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_445553503232	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_445553503232	2	2
+1:cluster7:c8_445553503232	0	2
+
+OG:	67	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_45424e4131425032	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_45424e4131425032	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_45424e4131425032	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_45424e4131425032	6	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_45424e4131425032	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_45424e4131425032	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_45424e4131425032	7	7
+1:cluster7:c8_45424e4131425032	7	7
+
+OG:	68	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_4543534954	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4543534954	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4543534954	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4543534954	6	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4543534954	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4543534954	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4543534954	7	7
+1:cluster7:c8_4543534954	9	7
+
+OG:	69	0	9	loss=5	loss_genetree=5
+1:cluster8:c1_45464e4133	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_45464e4133	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_45464e4133	1	1
+
+OG:	70	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_45494632414b34	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_45494632414b34	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_45494632414b34	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_45494632414b34	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_45494632414b34	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_45494632414b34	7	7
+1:cluster7:c8_45494632414b34	9	7
+
+OG:	71	0	14	loss=0	loss_genetree=0
+1:cluster8:c1_4549463542	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4549463542	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4549463542	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4549463542	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4549463542	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4549463542	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4549463542	7	7
+1:cluster7:c8_4549463542	7	7
+
+OG:	72	0	8	loss=6	loss_genetree=6
+1:cluster8:c1_454e505035	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_454e505035	1	1
+
+OG:	73	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4550445231	8	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_4550445231	8	8
+1:Anc3:Anc3	9	8
+1:cluster2:c3_4550445231	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4550445231	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4550445231	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4550445231	9	9
+1:cluster7:c8_4550445231	9	9
+
+OG:	74	0	5	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4550484234	1	1
+
+OG:	75	3	14	loss=0	loss_genetree=0
+1:cluster8:c1_4552434332	9	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_4552434332	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_4552434332	5	5
+1:Anc4:Anc4	5	5
+1:cluster1:c4_4552434332	0	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_4552434332	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_4552434332	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_4552434332	5	5
+1:cluster7:c8_4552434332	3	5
+
+OG:	76	0	9	loss=5	loss_genetree=5
+1:cluster8:c1_45524d4150	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_45524d4150	4	4
+1:Anc6:Anc6	4	4
+1:Anc7:Anc7	4	4
+1:cluster7:c8_45524d4150	4	4
+
+OG:	77	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_455a4831	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_455a4831	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_455a4831	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_455a4831	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_455a4831	2	2
+1:cluster7:c8_455a4831	2	2
+
+OG:	78	1	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4631334131	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_4631334131	4	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4631334131	1	1
+
+OG:	79	2	11	loss=3	loss_genetree=3
+1:cluster8:c1_46414d383344	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_46414d383344	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_46414d383344	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_46414d383344	4	2
+1:cluster7:c8_46414d383344	2	2
+
+OG:	80	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_4641525342	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_4641525342	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_4641525342	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_4641525342	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4641525342	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4641525342	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4641525342	9	9
+1:cluster7:c8_4641525342	9	9
+
+OG:	81	3	13	loss=1	loss_genetree=1
+1:cluster8:c1_4642584f35	9	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_4642584f35	4	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_4642584f35	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_4642584f35	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4642584f35	3	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_4642584f35	0	0
+1:cluster7:c8_4642584f35	0	0
+
+OG:	82	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_464553	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_464553	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_464553	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_464553	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_464553	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_464553	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_464553	7	7
+1:cluster7:c8_464553	9	7
+
+OG:	83	4	12	loss=2	loss_genetree=2
+1:cluster8:c1_464b42503135	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_464b42503135	2	2
+1:Anc4:Anc4	2	2
+1:cluster1:c4_464b42503135	1	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_464b42503135	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_464b42503135	1	2
+1:cluster7:c8_464b42503135	0	2
+
+OG:	84	3	13	loss=1	loss_genetree=1
+1:cluster8:c1_464b425037	9	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_464b425037	6	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_464b425037	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_464b425037	5	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_464b425037	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_464b425037	0	0
+1:cluster7:c8_464b425037	0	0
+
+OG:	85	2	11	loss=3	loss_genetree=3
+1:cluster8:c1_464e495031	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_464e495031	1	1
+1:Anc4:Anc4	3	1
+1:Anc5:Anc5	3	3
+1:cluster6:c5_464e495031	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_464e495031	4	3
+1:Anc7:Anc7	3	3
+1:cluster7:c8_464e495031	3	3
+
+OG:	86	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_464f534c32	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_464f534c32	5	5
+1:Anc3:Anc3	8	5
+1:cluster2:c3_464f534c32	8	8
+1:Anc4:Anc4	8	8
+1:Anc5:Anc5	8	8
+1:cluster6:c5_464f534c32	8	8
+1:Anc6:Anc6	8	8
+1:cluster9:c6_464f534c32	8	8
+1:Anc7:Anc7	8	8
+1:cluster10:c7_464f534c32	8	8
+1:cluster7:c8_464f534c32	1	8
+
+OG:	87	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_46585231	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_46585231	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_46585231	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_46585231	2	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_46585231	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_46585231	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_46585231	7	7
+1:cluster7:c8_46585231	9	7
+
+OG:	88	3	13	loss=1	loss_genetree=1
+1:cluster8:c1_46594e	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_46594e	2	2
+1:Anc4:Anc4	2	2
+1:cluster1:c4_46594e	7	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_46594e	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_46594e	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_46594e	2	2
+1:cluster7:c8_46594e	0	2
+
+OG:	89	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_47415443	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_47415443	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_47415443	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_47415443	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_47415443	8	4
+1:cluster7:c8_47415443	4	4
+
+OG:	90	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_47464d32	2	2
+1:Anc2:Anc2	2	2
+1:cluster3:c2_47464d32	9	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_47464d32	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_47464d32	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_47464d32	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_47464d32	2	2
+1:cluster7:c8_47464d32	0	2
+
+OG:	91	1	8	loss=6	loss_genetree=6
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_47494e31	2	1
+1:cluster7:c8_47494e31	1	1
+
+OG:	92	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_474c4531	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_474c4531	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_474c4531	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_474c4531	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_474c4531	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_474c4531	5	5
+1:cluster7:c8_474c4531	3	5
+
+OG:	93	3	14	loss=0	loss_genetree=0
+1:cluster8:c1_474c4934	0	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_474c4934	6	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_474c4934	0	0
+1:Anc4:Anc4	0	0
+1:cluster1:c4_474c4934	1	0
+1:Anc5:Anc5	5	0
+1:cluster6:c5_474c4934	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_474c4934	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_474c4934	5	5
+1:cluster7:c8_474c4934	5	5
+
+OG:	94	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_474c53	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_474c53	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_474c53	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_474c53	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_474c53	4	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_474c53	5	3
+1:cluster7:c8_474c53	3	3
+
+OG:	95	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_474e414933	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_474e414933	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_474e414933	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_474e414933	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_474e414933	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_474e414933	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_474e414933	7	7
+1:cluster7:c8_474e414933	9	7
+
+OG:	96	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_47504e33	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_47504e33	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_47504e33	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_47504e33	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_47504e33	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_47504e33	7	7
+1:cluster7:c8_47504e33	9	7
+
+OG:	97	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_4754463249	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4754463249	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4754463249	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4754463249	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4754463249	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4754463249	7	7
+1:cluster7:c8_4754463249	7	7
+
+OG:	98	0	8	loss=6	loss_genetree=6
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_484152424931	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_484152424931	1	1
+
+OG:	99	0	10	loss=4	loss_genetree=4
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_484441433131	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_484441433131	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_484441433131	1	1
+1:cluster7:c8_484441433131	1	1
+
+OG:	100	3	14	loss=0	loss_genetree=0
+1:cluster8:c1_4844484433	0	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_4844484433	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_4844484433	0	0
+1:Anc4:Anc4	0	0
+1:cluster1:c4_4844484433	1	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_4844484433	5	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4844484433	3	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_4844484433	0	0
+1:cluster7:c8_4844484433	0	0
+
+OG:	101	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_48454154523542	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_48454154523542	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_48454154523542	1	1
+1:Anc6:Anc6	3	1
+1:cluster9:c6_48454154523542	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_48454154523542	3	3
+1:cluster7:c8_48454154523542	3	3
+
+OG:	102	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4845425032	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4845425032	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4845425032	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4845425032	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4845425032	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4845425032	7	7
+1:cluster7:c8_4845425032	9	7
+
+OG:	103	0	7	loss=3	loss_genetree=3
+1:cluster8:c1_48455331	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_48455331	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_48455331	1	1
+
+OG:	104	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_48494e4650	1	1
+1:Anc2:Anc2	1	1
+1:cluster3:c2_48494e4650	2	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_48494e4650	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_48494e4650	1	1
+1:Anc6:Anc6	9	1
+1:cluster9:c6_48494e4650	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_48494e4650	9	9
+1:cluster7:c8_48494e4650	9	9
+
+OG:	105	1	11	loss=3	loss_genetree=3
+1:cluster8:c1_4849535433483241	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4849535433483241	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4849535433483241	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_4849535433483241	2	1
+1:cluster7:c8_4849535433483241	1	1
+
+OG:	106	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_484956455033	8	8
+1:Anc2:Anc2	8	8
+1:Anc3:Anc3	8	8
+1:cluster2:c3_484956455033	8	8
+1:Anc4:Anc4	8	8
+1:Anc5:Anc5	8	8
+1:cluster6:c5_484956455033	8	8
+1:Anc6:Anc6	8	8
+1:cluster9:c6_484956455033	8	8
+1:Anc7:Anc7	8	8
+1:cluster10:c7_484956455033	8	8
+1:cluster7:c8_484956455033	8	8
+
+OG:	107	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_484f584137	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_484f584137	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_484f584137	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_484f584137	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_484f584137	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_484f584137	5	5
+1:cluster7:c8_484f584137	5	5
+
+OG:	108	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_4853504431	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4853504431	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4853504431	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4853504431	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4853504431	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4853504431	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4853504431	7	7
+1:cluster7:c8_4853504431	7	7
+
+OG:	109	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_48544154495032	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_48544154495032	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_48544154495032	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_48544154495032	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_48544154495032	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_48544154495032	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_48544154495032	7	7
+1:cluster7:c8_48544154495032	9	7
+
+OG:	110	3	12	loss=2	loss_genetree=2
+1:cluster8:c1_4856434e31	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_4856434e31	4	4
+1:Anc4:Anc4	3	4
+1:cluster1:c4_4856434e31	0	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_4856434e31	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_4856434e31	1	3
+1:Anc7:Anc7	3	3
+1:cluster7:c8_4856434e31	3	3
+
+OG:	111	1	6	loss=4	loss_genetree=4
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:cluster1:c4_4943414d31	6	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4943414d31	1	1
+
+OG:	112	0	14	loss=0	loss_genetree=0
+1:cluster8:c1_494c4632	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_494c4632	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_494c4632	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_494c4632	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_494c4632	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_494c4632	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_494c4632	7	7
+1:cluster7:c8_494c4632	7	7
+
+OG:	113	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_494e505031	9	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_494e505031	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_494e505031	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_494e505031	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_494e505031	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_494e505031	0	0
+1:cluster7:c8_494e505031	0	0
+
+OG:	114	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_494e50503542	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_494e50503542	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_494e50503542	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_494e50503542	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_494e50503542	6	2
+1:cluster7:c8_494e50503542	2	2
+
+OG:	115	2	11	loss=3	loss_genetree=3
+1:Anc2:Anc2	1	1
+1:cluster3:c2_4954474156	8	1
+1:Anc3:Anc3	3	1
+1:cluster2:c3_4954474156	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_4954474156	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_4954474156	3	3
+1:Anc7:Anc7	3	3
+1:cluster7:c8_4954474156	3	3
+
+OG:	116	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4b41543641	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_4b41543641	6	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_4b41543641	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4b41543641	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4b41543641	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4b41543641	9	9
+1:cluster7:c8_4b41543641	9	9
+
+OG:	117	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_4b43544436	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	3	1
+1:cluster2:c3_4b43544436	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_4b43544436	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_4b43544436	4	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_4b43544436	3	3
+1:cluster7:c8_4b43544436	3	3
+
+OG:	118	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_4b444d3242	6	6
+1:Anc2:Anc2	9	6
+1:cluster3:c2_4b444d3242	9	9
+1:Anc3:Anc3	9	9
+1:cluster2:c3_4b444d3242	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_4b444d3242	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4b444d3242	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4b444d3242	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4b444d3242	9	9
+1:cluster7:c8_4b444d3242	9	9
+
+OG:	119	3	14	loss=0	loss_genetree=0
+1:cluster8:c1_4b48535250	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4b48535250	9	7
+1:Anc3:Anc3	9	7
+1:cluster2:c3_4b48535250	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_4b48535250	3	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4b48535250	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4b48535250	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4b48535250	9	9
+1:cluster7:c8_4b48535250	9	9
+
+OG:	120	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4b49414130313936	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_4b49414130313936	1	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_4b49414130313936	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_4b49414130313936	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_4b49414130313936	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_4b49414130313936	5	5
+1:cluster7:c8_4b49414130313936	5	5
+
+OG:	121	0	7	loss=7	loss_genetree=7
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4b49414130373534	1	1
+
+OG:	122	3	13	loss=1	loss_genetree=1
+1:cluster8:c1_4b49414131343239	1	1
+1:Anc2:Anc2	4	1
+1:cluster3:c2_4b49414131343239	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_4b49414131343239	2	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	8	4
+1:cluster6:c5_4b49414131343239	8	8
+1:Anc6:Anc6	8	8
+1:cluster9:c6_4b49414131343239	8	8
+1:Anc7:Anc7	8	8
+1:cluster10:c7_4b49414131343239	8	8
+1:cluster7:c8_4b49414131343239	8	8
+
+OG:	123	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_4b4946313841	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_4b4946313841	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_4b4946313841	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_4b4946313841	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_4b4946313841	2	2
+1:cluster7:c8_4b4946313841	0	2
+
+OG:	124	0	11	loss=3	loss_genetree=3
+1:cluster8:c1_4b49463142	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_4b49463142	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_4b49463142	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_4b49463142	2	2
+1:Anc7:Anc7	2	2
+1:cluster7:c8_4b49463142	2	2
+
+OG:	125	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4b4c48444334	0	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_4b4c48444334	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_4b4c48444334	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_4b4c48444334	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4b4c48444334	3	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_4b4c48444334	0	0
+1:cluster7:c8_4b4c48444334	0	0
+
+OG:	126	3	12	loss=2	loss_genetree=2
+1:cluster8:c1_4b4e544331	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_4b4e544331	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_4b4e544331	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_4b4e544331	6	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_4b4e544331	4	2
+1:cluster7:c8_4b4e544331	4	2
+
+OG:	127	4	13	loss=1	loss_genetree=1
+1:cluster8:c1_4c334d42544c33	1	1
+1:Anc2:Anc2	1	1
+1:cluster3:c2_4c334d42544c33	2	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_4c334d42544c33	3	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_4c334d42544c33	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_4c334d42544c33	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_4c334d42544c33	1	2
+1:cluster7:c8_4c334d42544c33	2	2
+
+OG:	128	0	8	loss=6	loss_genetree=6
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4c47414c534c	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4c47414c534c	1	1
+
+OG:	129	0	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4c494c524233	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4c494c524233	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4c494c524233	1	1
+
+OG:	130	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_4c5442	1	1
+1:Anc2:Anc2	1	1
+1:cluster3:c2_4c5442	2	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4c5442	1	1
+1:Anc4:Anc4	1	1
+1:cluster1:c4_4c5442	2	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4c5442	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4c5442	1	1
+
+OG:	131	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_4d4144324c31	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4d4144324c31	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4d4144324c31	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4d4144324c31	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4d4144324c31	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4d4144324c31	7	7
+1:cluster7:c8_4d4144324c31	7	7
+
+OG:	132	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_4d414647	0	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_4d414647	6	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_4d414647	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_4d414647	5	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4d414647	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_4d414647	0	0
+1:cluster7:c8_4d414647	0	0
+
+OG:	133	0	14	loss=0	loss_genetree=0
+1:cluster8:c1_4d4150324b31	8	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_4d4150324b31	8	8
+1:Anc3:Anc3	8	8
+1:cluster2:c3_4d4150324b31	8	8
+1:Anc4:Anc4	8	8
+1:cluster1:c4_4d4150324b31	8	8
+1:Anc5:Anc5	8	8
+1:cluster6:c5_4d4150324b31	8	8
+1:Anc6:Anc6	8	8
+1:cluster9:c6_4d4150324b31	8	8
+1:Anc7:Anc7	8	8
+1:cluster10:c7_4d4150324b31	8	8
+1:cluster7:c8_4d4150324b31	8	8
+
+OG:	134	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_4d4150334b3133	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4d4150334b3133	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4d4150334b3133	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4d4150334b3133	3	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4d4150334b3133	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4d4150334b3133	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4d4150334b3133	7	7
+1:cluster7:c8_4d4150334b3133	9	7
+
+OG:	135	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_4d424433	9	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_4d424433	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_4d424433	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4d424433	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4d424433	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4d424433	9	9
+1:cluster7:c8_4d424433	9	9
+
+OG:	136	0	8	loss=6	loss_genetree=6
+1:cluster8:c1_4d424e4c312d415331	5	5
+1:Anc2:Anc2	5	5
+1:Anc3:Anc3	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:Anc6:Anc6	5	5
+1:Anc7:Anc7	5	5
+1:cluster7:c8_4d424e4c312d415331	5	5
+
+OG:	137	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_4d454352	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_4d454352	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_4d454352	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_4d454352	3	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4d454352	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4d454352	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4d454352	9	9
+1:cluster7:c8_4d454352	9	9
+
+OG:	138	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4d45443234	4	4
+1:Anc2:Anc2	4	4
+1:cluster3:c2_4d45443234	4	4
+1:Anc3:Anc3	6	4
+1:cluster2:c3_4d45443234	6	6
+1:Anc4:Anc4	6	6
+1:Anc5:Anc5	6	6
+1:cluster6:c5_4d45443234	6	6
+1:Anc6:Anc6	6	6
+1:cluster9:c6_4d45443234	6	6
+1:Anc7:Anc7	6	6
+1:cluster10:c7_4d45443234	6	6
+1:cluster7:c8_4d45443234	6	6
+
+OG:	139	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_4d45463244	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_4d45463244	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_4d45463244	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_4d45463244	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_4d45463244	4	4
+1:cluster7:c8_4d45463244	6	4
+
+OG:	140	0	9	loss=5	loss_genetree=5
+1:cluster8:c1_4d4552544b	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4d4552544b	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_4d4552544b	1	1
+
+OG:	141	3	13	loss=1	loss_genetree=1
+1:cluster8:c1_4d474d4531	5	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_4d474d4531	4	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_4d474d4531	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_4d474d4531	5	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4d474d4531	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_4d474d4531	0	0
+1:cluster7:c8_4d474d4531	0	0
+
+OG:	142	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_4d4946	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4d4946	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4d4946	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4d4946	5	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4d4946	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4d4946	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4d4946	7	7
+1:cluster7:c8_4d4946	7	7
+
+OG:	143	2	10	loss=4	loss_genetree=4
+1:cluster8:c1_4d505037	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_4d505037	3	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_4d505037	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster7:c8_4d505037	0	2
+
+OG:	144	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_4d50524950	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_4d50524950	1	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_4d50524950	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_4d50524950	5	5
+1:Anc6:Anc6	3	5
+1:cluster9:c6_4d50524950	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_4d50524950	3	3
+1:cluster7:c8_4d50524950	3	3
+
+OG:	145	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_4d544552464432	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4d544552464432	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4d544552464432	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4d544552464432	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4d544552464432	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4d544552464432	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4d544552464432	7	7
+1:cluster7:c8_4d544552464432	9	7
+
+OG:	146	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_4d54465031	1	4
+1:Anc2:Anc2	4	4
+1:cluster3:c2_4d54465031	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_4d54465031	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	9	4
+1:cluster6:c5_4d54465031	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4d54465031	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4d54465031	9	9
+1:cluster7:c8_4d54465031	9	9
+
+OG:	147	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_4d544d523134	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_4d544d523134	6	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_4d544d523134	9	9
+1:Anc4:Anc4	5	9
+1:cluster1:c4_4d544d523134	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_4d544d523134	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_4d544d523134	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_4d544d523134	5	5
+1:cluster7:c8_4d544d523134	5	5
+
+OG:	148	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_4d54524e52324c3132	0	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_4d54524e52324c3132	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_4d54524e52324c3132	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_4d54524e52324c3132	5	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4d54524e52324c3132	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_4d54524e52324c3132	3	0
+1:cluster7:c8_4d54524e52324c3132	0	0
+
+OG:	149	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_4d5a4631	9	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_4d5a4631	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_4d5a4631	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_4d5a4631	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4d5a4631	0	0
+1:Anc7:Anc7	4	0
+1:cluster10:c7_4d5a4631	4	4
+1:cluster7:c8_4d5a4631	4	4
+
+OG:	150	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_4e414232	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4e414232	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4e414232	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_4e414232	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_4e414232	1	1
+1:cluster7:c8_4e414232	1	1
+
+OG:	151	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4e41525332	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_4e41525332	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_4e41525332	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_4e41525332	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_4e41525332	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_4e41525332	9	9
+1:cluster7:c8_4e41525332	9	9
+
+OG:	152	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_4e415350	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4e415350	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4e415350	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4e415350	6	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4e415350	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4e415350	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4e415350	7	7
+1:cluster7:c8_4e415350	7	7
+
+OG:	153	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_4e42504631	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4e42504631	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4e42504631	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_4e42504631	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_4e42504631	1	1
+1:cluster7:c8_4e42504631	1	1
+
+OG:	154	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_4e4341504432	9	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_4e4341504432	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_4e4341504432	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_4e4341504432	5	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4e4341504432	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_4e4341504432	0	0
+1:cluster7:c8_4e4341504432	0	0
+
+OG:	155	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_4e4341504433	9	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_4e4341504433	6	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_4e4341504433	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_4e4341504433	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_4e4341504433	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_4e4341504433	0	0
+1:cluster7:c8_4e4341504433	0	0
+
+OG:	156	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_4e454b33	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_4e454b33	4	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_4e454b33	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_4e454b33	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_4e454b33	6	1
+1:cluster7:c8_4e454b33	1	1
+
+OG:	157	3	12	loss=2	loss_genetree=2
+1:cluster8:c1_4e464958	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_4e464958	2	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_4e464958	1	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_4e464958	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_4e464958	8	4
+1:cluster7:c8_4e464958	4	4
+
+OG:	158	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_4e4d4533	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4e4d4533	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4e4d4533	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4e4d4533	5	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4e4d4533	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4e4d4533	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4e4d4533	7	7
+1:cluster7:c8_4e4d4533	9	7
+
+OG:	159	0	10	loss=4	loss_genetree=4
+1:cluster8:c1_4e4f564131	3	3
+1:Anc2:Anc2	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_4e4f564131	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_4e4f564131	3	3
+1:Anc6:Anc6	3	3
+1:Anc7:Anc7	3	3
+1:cluster7:c8_4e4f564131	3	3
+
+OG:	160	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_4e514f32	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4e514f32	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4e514f32	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4e514f32	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4e514f32	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4e514f32	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4e514f32	7	7
+1:cluster7:c8_4e514f32	9	7
+
+OG:	161	0	10	loss=4	loss_genetree=4
+1:cluster8:c1_4e52314432	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_4e52314432	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_4e52314432	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster7:c8_4e52314432	2	2
+
+OG:	162	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_4e52344131	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4e52344131	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4e52344131	7	7
+1:Anc4:Anc4	6	7
+1:Anc5:Anc5	6	6
+1:cluster6:c5_4e52344131	6	6
+1:Anc6:Anc6	6	6
+1:cluster9:c6_4e52344131	6	6
+1:Anc7:Anc7	6	6
+1:cluster10:c7_4e52344131	6	6
+1:cluster7:c8_4e52344131	6	6
+
+OG:	163	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_4e55504c32	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_4e55504c32	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_4e55504c32	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_4e55504c32	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_4e55504c32	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_4e55504c32	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_4e55504c32	7	7
+1:cluster7:c8_4e55504c32	9	7
+
+OG:	164	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_4f4754	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_4f4754	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_4f4754	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_4f4754	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_4f4754	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_4f4754	5	5
+1:cluster7:c8_4f4754	5	5
+
+OG:	165	0	11	loss=3	loss_genetree=3
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_503252593131	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_503252593131	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_503252593131	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_503252593131	4	4
+1:cluster7:c8_503252593131	4	4
+
+OG:	166	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_5041495032	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_5041495032	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_5041495032	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_5041495032	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_5041495032	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_5041495032	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_5041495032	9	9
+1:cluster7:c8_5041495032	9	9
+
+OG:	167	3	14	loss=0	loss_genetree=0
+1:cluster8:c1_50414b31	6	6
+1:Anc2:Anc2	9	6
+1:cluster3:c2_50414b31	9	9
+1:Anc3:Anc3	6	9
+1:cluster2:c3_50414b31	6	6
+1:Anc4:Anc4	6	6
+1:cluster1:c4_50414b31	8	6
+1:Anc5:Anc5	6	6
+1:cluster6:c5_50414b31	6	6
+1:Anc6:Anc6	6	6
+1:cluster9:c6_50414b31	6	6
+1:Anc7:Anc7	6	6
+1:cluster10:c7_50414b31	6	6
+1:cluster7:c8_50414b31	6	6
+
+OG:	168	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_50414b31495031	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_50414b31495031	0	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_50414b31495031	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_50414b31495031	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_50414b31495031	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_50414b31495031	9	9
+1:cluster7:c8_50414b31495031	9	9
+
+OG:	169	3	13	loss=1	loss_genetree=1
+1:cluster8:c1_50414b34	1	1
+1:Anc2:Anc2	1	1
+1:cluster3:c2_50414b34	3	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_50414b34	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_50414b34	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_50414b34	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_50414b34	2	2
+1:cluster7:c8_50414b34	4	2
+
+OG:	170	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_5041504f4c47	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_5041504f4c47	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_5041504f4c47	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_5041504f4c47	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_5041504f4c47	2	2
+1:cluster7:c8_5041504f4c47	2	2
+
+OG:	171	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_504150535331	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_504150535331	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_504150535331	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_504150535331	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_504150535331	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_504150535331	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_504150535331	7	7
+1:cluster7:c8_504150535331	9	7
+
+OG:	172	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_5041524b37	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_5041524b37	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_5041524b37	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_5041524b37	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_5041524b37	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_5041524b37	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_5041524b37	9	9
+1:cluster7:c8_5041524b37	9	9
+
+OG:	173	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_50425833	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_50425833	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_50425833	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_50425833	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_50425833	4	2
+1:cluster7:c8_50425833	2	2
+
+OG:	174	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_5044453444	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_5044453444	6	6
+1:Anc3:Anc3	6	6
+1:cluster2:c3_5044453444	6	6
+1:Anc4:Anc4	6	6
+1:Anc5:Anc5	6	6
+1:cluster6:c5_5044453444	6	6
+1:Anc6:Anc6	6	6
+1:cluster9:c6_5044453444	6	6
+1:Anc7:Anc7	6	6
+1:cluster10:c7_5044453444	1	6
+1:cluster7:c8_5044453444	6	6
+
+OG:	175	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_50444c494d31	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_50444c494d31	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_50444c494d31	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_50444c494d31	8	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_50444c494d31	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_50444c494d31	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_50444c494d31	7	7
+1:cluster7:c8_50444c494d31	7	7
+
+OG:	176	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_50454c4f	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_50454c4f	2	2
+1:Anc4:Anc4	2	2
+1:cluster1:c4_50454c4f	1	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_50454c4f	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_50454c4f	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_50454c4f	2	2
+1:cluster7:c8_50454c4f	2	2
+
+OG:	177	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_5045583133	8	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_5045583133	8	8
+1:Anc3:Anc3	8	8
+1:cluster2:c3_5045583133	8	8
+1:Anc4:Anc4	8	8
+1:Anc5:Anc5	0	8
+1:cluster6:c5_5045583133	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_5045583133	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_5045583133	3	0
+1:cluster7:c8_5045583133	0	0
+
+OG:	178	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_504943414c4d	2	2
+1:Anc2:Anc2	2	2
+1:cluster3:c2_504943414c4d	0	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_504943414c4d	2	2
+1:Anc4:Anc4	2	2
+1:cluster1:c4_504943414c4d	1	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_504943414c4d	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_504943414c4d	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_504943414c4d	2	2
+1:cluster7:c8_504943414c4d	2	2
+
+OG:	179	1	11	loss=3	loss_genetree=3
+1:cluster8:c1_504950344b3242	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_504950344b3242	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_504950344b3242	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_504950344b3242	2	1
+1:cluster7:c8_504950344b3242	1	1
+
+OG:	180	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_504c4b31	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_504c4b31	0	6
+1:Anc3:Anc3	6	6
+1:cluster2:c3_504c4b31	6	6
+1:Anc4:Anc4	6	6
+1:Anc5:Anc5	6	6
+1:cluster6:c5_504c4b31	6	6
+1:Anc6:Anc6	6	6
+1:cluster9:c6_504c4b31	6	6
+1:Anc7:Anc7	6	6
+1:cluster10:c7_504c4b31	1	6
+1:cluster7:c8_504c4b31	6	6
+
+OG:	181	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_504c524731	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_504c524731	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_504c524731	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_504c524731	6	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_504c524731	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_504c524731	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_504c524731	7	7
+1:cluster7:c8_504c524731	9	7
+
+OG:	182	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_504f4c45	9	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_504f4c45	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_504f4c45	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_504f4c45	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_504f4c45	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_504f4c45	5	5
+1:cluster7:c8_504f4c45	5	5
+
+OG:	183	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_504f4c523246	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_504f4c523246	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_504f4c523246	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_504f4c523246	8	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_504f4c523246	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_504f4c523246	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_504f4c523246	7	7
+1:cluster7:c8_504f4c523246	7	7
+
+OG:	184	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_504f4c52324c	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_504f4c52324c	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_504f4c52324c	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_504f4c52324c	6	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_504f4c52324c	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_504f4c52324c	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_504f4c52324c	7	7
+1:cluster7:c8_504f4c52324c	7	7
+
+OG:	185	0	7	loss=7	loss_genetree=7
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_50504150444333	1	1
+
+OG:	186	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_5050415241	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_5050415241	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_5050415241	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_5050415241	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_5050415241	1	1
+1:cluster7:c8_5050415241	1	1
+
+OG:	187	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_505046494131	1	1
+1:Anc2:Anc2	1	1
+1:cluster3:c2_505046494131	8	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_505046494131	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_505046494131	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_505046494131	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_505046494131	2	2
+1:cluster7:c8_505046494131	2	2
+
+OG:	188	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_5050494c33	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_5050494c33	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_5050494c33	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_5050494c33	1	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_5050494c33	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_5050494c33	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_5050494c33	9	9
+1:cluster7:c8_5050494c33	9	9
+
+OG:	189	0	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_50504950354b31	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_50504950354b31	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_50504950354b31	1	1
+
+OG:	190	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_50505031523942	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_50505031523942	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_50505031523942	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_50505031523942	4	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_50505031523942	1	1
+1:cluster7:c8_50505031523942	1	1
+
+OG:	191	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_505050324342	0	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_505050324342	6	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_505050324342	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_505050324342	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_505050324342	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_505050324342	0	0
+1:cluster7:c8_505050324342	0	0
+
+OG:	192	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_50505032523541	8	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_50505032523541	8	8
+1:Anc3:Anc3	8	8
+1:cluster2:c3_50505032523541	8	8
+1:Anc4:Anc4	8	8
+1:Anc5:Anc5	0	8
+1:cluster6:c5_50505032523541	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_50505032523541	3	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_50505032523541	0	0
+1:cluster7:c8_50505032523541	0	0
+
+OG:	193	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_50505032523545	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_50505032523545	6	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_50505032523545	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_50505032523545	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_50505032523545	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_50505032523545	9	9
+1:cluster7:c8_50505032523545	9	9
+
+OG:	194	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_5051425031	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_5051425031	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_5051425031	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_5051425031	8	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_5051425031	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_5051425031	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_5051425031	7	7
+1:cluster7:c8_5051425031	9	7
+
+OG:	195	1	8	loss=6	loss_genetree=6
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_50524f53455232	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster7:c8_50524f53455232	2	2
+
+OG:	196	3	12	loss=2	loss_genetree=2
+1:cluster8:c1_5052523131	1	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_5052523131	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_5052523131	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_5052523131	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_5052523131	2	4
+1:cluster7:c8_5052523131	6	4
+
+OG:	197	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_5052524734	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_5052524734	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_5052524734	9	9
+1:Anc4:Anc4	5	9
+1:Anc5:Anc5	5	5
+1:cluster6:c5_5052524734	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_5052524734	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_5052524734	5	5
+1:cluster7:c8_5052524734	5	5
+
+OG:	198	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_50535450495031	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_50535450495031	1	1
+1:Anc4:Anc4	1	1
+1:cluster1:c4_50535450495031	6	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_50535450495031	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_50535450495031	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_50535450495031	1	1
+
+OG:	199	0	14	loss=0	loss_genetree=0
+1:cluster8:c1_505452484431	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_505452484431	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_505452484431	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_505452484431	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_505452484431	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_505452484431	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_505452484431	7	7
+1:cluster7:c8_505452484431	7	7
+
+OG:	200	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_5241423130	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_5241423130	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_5241423130	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_5241423130	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_5241423130	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_5241423130	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_5241423130	7	7
+1:cluster7:c8_5241423130	9	7
+
+OG:	201	2	11	loss=3	loss_genetree=3
+1:cluster8:c1_5241423230	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_5241423230	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	8	4
+1:cluster6:c5_5241423230	8	8
+1:Anc6:Anc6	8	8
+1:cluster9:c6_5241423230	8	8
+1:Anc7:Anc7	8	8
+1:cluster7:c8_5241423230	1	8
+
+OG:	202	3	14	loss=0	loss_genetree=0
+1:cluster8:c1_5241423542	9	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_5241423542	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_5241423542	0	0
+1:Anc4:Anc4	0	0
+1:cluster1:c4_5241423542	1	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_5241423542	5	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_5241423542	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_5241423542	0	0
+1:cluster7:c8_5241423542	0	0
+
+OG:	203	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_5241443531	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_5241443531	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_5241443531	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_5241443531	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_5241443531	5	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_5241443531	7	7
+1:cluster7:c8_5241443531	9	7
+
+OG:	204	3	14	loss=0	loss_genetree=0
+1:cluster8:c1_52414631	8	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_52414631	8	8
+1:Anc3:Anc3	8	8
+1:cluster2:c3_52414631	8	8
+1:Anc4:Anc4	8	8
+1:cluster1:c4_52414631	8	8
+1:Anc5:Anc5	0	8
+1:cluster6:c5_52414631	5	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_52414631	3	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_52414631	0	0
+1:cluster7:c8_52414631	0	0
+
+OG:	205	0	10	loss=4	loss_genetree=4
+1:cluster8:c1_5241503147415032	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_5241503147415032	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_5241503147415032	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_5241503147415032	1	1
+
+OG:	206	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_5242425035	4	4
+1:Anc2:Anc2	4	4
+1:cluster3:c2_5242425035	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_5242425035	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_5242425035	1	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_5242425035	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_5242425035	4	4
+1:cluster7:c8_5242425035	4	4
+
+OG:	207	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_52424c31	9	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_52424c31	6	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_52424c31	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_52424c31	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_52424c31	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_52424c31	0	0
+1:cluster7:c8_52424c31	0	0
+
+OG:	208	1	11	loss=3	loss_genetree=3
+1:cluster8:c1_52465833	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_52465833	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_52465833	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_52465833	2	2
+1:cluster7:c8_52465833	2	2
+
+OG:	209	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_52475332	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_52475332	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_52475332	7	7
+1:Anc4:Anc4	6	7
+1:cluster1:c4_52475332	6	6
+1:Anc5:Anc5	6	6
+1:cluster6:c5_52475332	6	6
+1:Anc6:Anc6	6	6
+1:cluster9:c6_52475332	6	6
+1:Anc7:Anc7	6	6
+1:cluster10:c7_52475332	6	6
+1:cluster7:c8_52475332	6	6
+
+OG:	210	0	8	loss=6	loss_genetree=6
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_524842444632	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_524842444632	1	1
+
+OG:	211	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_524e415345483243	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_524e415345483243	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_524e415345483243	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_524e415345483243	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_524e415345483243	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_524e415345483243	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_524e415345483243	7	7
+1:cluster7:c8_524e415345483243	7	7
+
+OG:	212	1	7	loss=7	loss_genetree=7
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster7:c8_524f5232	2	2
+
+OG:	213	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_525031312d3130354e31342e31	1	1
+1:Anc2:Anc2	1	1
+1:cluster3:c2_525031312d3130354e31342e31	2	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_525031312d3130354e31342e31	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_525031312d3130354e31342e31	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_525031312d3130354e31342e31	2	1
+1:cluster7:c8_525031312d3130354e31342e31	1	1
+
+OG:	214	0	10	loss=4	loss_genetree=4
+1:cluster8:c1_525031312d3331354f362e31	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_525031312d3331354f362e31	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_525031312d3331354f362e31	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_525031312d3331354f362e31	1	1
+
+OG:	215	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_525031312d3333324831342e32	8	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_525031312d3333324831342e32	8	8
+1:Anc3:Anc3	8	8
+1:cluster2:c3_525031312d3333324831342e32	8	8
+1:Anc4:Anc4	8	8
+1:Anc5:Anc5	0	8
+1:cluster6:c5_525031312d3333324831342e32	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_525031312d3333324831342e32	3	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_525031312d3333324831342e32	0	0
+1:cluster7:c8_525031312d3333324831342e32	0	0
+
+OG:	216	2	7	loss=7	loss_genetree=7
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:Anc6:Anc6	3	2
+1:Anc7:Anc7	3	3
+1:cluster7:c8_525031312d33385032322e32	3	3
+
+OG:	217	1	9	loss=3	loss_genetree=3
+1:cluster8:c1_525031312d34343342372e31	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_525031312d34343342372e31	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_525031312d34343342372e31	1	1
+1:Anc7:Anc7	-1	1
+
+OG:	218	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_525031312d3437354e32322e34	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_525031312d3437354e32322e34	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_525031312d3437354e32322e34	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_525031312d3437354e32322e34	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_525031312d3437354e32322e34	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_525031312d3437354e32322e34	2	3
+1:cluster7:c8_525031312d3437354e32322e34	3	3
+
+OG:	219	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_525031312d3533394c31302e33	5	5
+1:Anc2:Anc2	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_525031312d3533394c31302e33	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_525031312d3533394c31302e33	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_525031312d3533394c31302e33	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_525031312d3533394c31302e33	5	5
+1:cluster7:c8_525031312d3533394c31302e33	5	5
+
+OG:	220	0	8	loss=6	loss_genetree=6
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_525031312d364a32342e36	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_525031312d364a32342e36	1	1
+
+OG:	221	0	11	loss=3	loss_genetree=3
+1:cluster8:c1_525031312d373750362e32	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_525031312d373750362e32	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_525031312d373750362e32	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_525031312d373750362e32	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_525031312d373750362e32	1	1
+
+OG:	222	2	11	loss=3	loss_genetree=3
+1:cluster8:c1_525047524950314c	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_525047524950314c	4	4
+1:Anc4:Anc4	3	4
+1:Anc5:Anc5	3	3
+1:cluster6:c5_525047524950314c	3	3
+1:Anc6:Anc6	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_525047524950314c	5	3
+1:cluster7:c8_525047524950314c	3	3
+
+OG:	223	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_52505341503538	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_52505341503538	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_52505341503538	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_52505341503538	5	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_52505341503538	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_52505341503538	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_52505341503538	7	7
+1:cluster7:c8_52505341503538	7	7
+
+OG:	224	1	11	loss=3	loss_genetree=3
+1:cluster8:c1_52585241	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_52585241	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_52585241	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_52585241	6	1
+1:cluster7:c8_52585241	1	1
+
+OG:	225	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_5341464232	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_5341464232	9	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_5341464232	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_5341464232	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_5341464232	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_5341464232	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_5341464232	7	7
+1:cluster7:c8_5341464232	9	7
+
+OG:	226	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_53435032	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_53435032	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_53435032	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_53435032	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_53435032	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_53435032	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_53435032	9	9
+1:cluster7:c8_53435032	9	9
+
+OG:	227	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_53444343414733	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_53444343414733	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_53444343414733	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_53444343414733	4	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_53444343414733	1	1
+1:cluster7:c8_53444343414733	1	1
+
+OG:	228	0	9	loss=5	loss_genetree=5
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_53454336314132	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_53454336314132	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_53454336314132	1	1
+
+OG:	229	4	12	loss=2	loss_genetree=2
+1:cluster8:c1_53454349534250324c	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_53454349534250324c	4	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_53454349534250324c	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_53454349534250324c	4	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_53454349534250324c	2	2
+1:cluster7:c8_53454349534250324c	0	2
+
+OG:	230	0	14	loss=0	loss_genetree=0
+1:cluster8:c1_53465051	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_53465051	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_53465051	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_53465051	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_53465051	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_53465051	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_53465051	7	7
+1:cluster7:c8_53465051	7	7
+
+OG:	231	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_534b49	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_534b49	2	6
+1:Anc3:Anc3	6	6
+1:cluster2:c3_534b49	6	6
+1:Anc4:Anc4	6	6
+1:Anc5:Anc5	6	6
+1:cluster6:c5_534b49	6	6
+1:Anc6:Anc6	6	6
+1:cluster9:c6_534b49	6	6
+1:Anc7:Anc7	6	6
+1:cluster10:c7_534b49	6	6
+1:cluster7:c8_534b49	6	6
+
+OG:	232	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_534b494c	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_534b494c	6	6
+1:Anc3:Anc3	6	6
+1:cluster2:c3_534b494c	6	6
+1:Anc4:Anc4	6	6
+1:Anc5:Anc5	6	6
+1:cluster6:c5_534b494c	6	6
+1:Anc6:Anc6	6	6
+1:cluster9:c6_534b494c	6	6
+1:Anc7:Anc7	6	6
+1:cluster10:c7_534b494c	6	6
+1:cluster7:c8_534b494c	6	6
+
+OG:	233	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_534b5032	8	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_534b5032	8	8
+1:Anc3:Anc3	9	8
+1:cluster2:c3_534b5032	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_534b5032	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_534b5032	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_534b5032	9	9
+1:cluster7:c8_534b5032	9	9
+
+OG:	234	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_534c4331394131	4	4
+1:Anc2:Anc2	4	4
+1:cluster3:c2_534c4331394131	4	4
+1:Anc3:Anc3	6	4
+1:cluster2:c3_534c4331394131	6	6
+1:Anc4:Anc4	6	6
+1:Anc5:Anc5	6	6
+1:cluster6:c5_534c4331394131	6	6
+1:Anc6:Anc6	6	6
+1:cluster9:c6_534c4331394131	6	6
+1:Anc7:Anc7	6	6
+1:cluster10:c7_534c4331394131	6	6
+1:cluster7:c8_534c4331394131	6	6
+
+OG:	235	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_534c433335453242	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_534c433335453242	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_534c433335453242	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_534c433335453242	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_534c433335453242	4	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_534c433335453242	3	3
+1:cluster7:c8_534c433335453242	5	3
+
+OG:	236	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_534d4737	0	0
+1:Anc2:Anc2	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_534d4737	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_534d4737	0	0
+1:Anc6:Anc6	4	0
+1:cluster9:c6_534d4737	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_534d4737	4	4
+1:cluster7:c8_534d4737	4	4
+
+OG:	237	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_534d55524632	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_534d55524632	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_534d55524632	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_534d55524632	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_534d55524632	2	2
+1:cluster7:c8_534d55524632	0	2
+
+OG:	238	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_534e41504333	3	3
+1:Anc2:Anc2	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_534e41504333	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_534e41504333	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_534e41504333	4	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_534e41504333	3	3
+1:cluster7:c8_534e41504333	3	3
+
+OG:	239	1	11	loss=3	loss_genetree=3
+1:cluster8:c1_534e5837	1	1
+1:Anc2:Anc2	1	1
+1:cluster3:c2_534e5837	2	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_534e5837	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_534e5837	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_534e5837	1	1
+
+OG:	240	1	10	loss=4	loss_genetree=4
+1:cluster8:c1_535247415032	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_535247415032	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_535247415032	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster7:c8_535247415032	2	2
+
+OG:	241	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_53525031342d415331	3	3
+1:Anc2:Anc2	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_53525031342d415331	3	3
+1:Anc4:Anc4	3	3
+1:cluster1:c4_53525031342d415331	4	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_53525031342d415331	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_53525031342d415331	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_53525031342d415331	3	3
+1:cluster7:c8_53525031342d415331	3	3
+
+OG:	242	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_5353504e	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_5353504e	1	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_5353504e	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_5353504e	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_5353504e	8	4
+1:cluster7:c8_5353504e	4	4
+
+OG:	243	4	13	loss=1	loss_genetree=1
+1:cluster8:c1_53543647414c4e414336	1	1
+1:Anc2:Anc2	1	1
+1:cluster3:c2_53543647414c4e414336	8	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_53543647414c4e414336	3	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_53543647414c4e414336	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_53543647414c4e414336	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_53543647414c4e414336	2	2
+1:cluster7:c8_53543647414c4e414336	4	2
+
+OG:	244	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_5354415436	0	0
+1:Anc2:Anc2	0	0
+1:cluster3:c2_5354415436	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_5354415436	0	0
+1:Anc4:Anc4	0	0
+1:cluster1:c4_5354415436	1	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_5354415436	0	0
+1:Anc6:Anc6	8	0
+1:cluster9:c6_5354415436	8	8
+1:Anc7:Anc7	8	8
+1:cluster10:c7_5354415436	8	8
+1:cluster7:c8_5354415436	8	8
+
+OG:	245	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_53544b3338	9	0
+1:Anc2:Anc2	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_53544b3338	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_53544b3338	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_53544b3338	0	0
+1:Anc7:Anc7	0	0
+1:cluster10:c7_53544b3338	0	0
+1:cluster7:c8_53544b3338	0	0
+
+OG:	246	4	12	loss=2	loss_genetree=2
+1:cluster8:c1_535550543348	5	0
+1:Anc2:Anc2	0	0
+1:Anc3:Anc3	0	0
+1:cluster2:c3_535550543348	0	0
+1:Anc4:Anc4	0	0
+1:Anc5:Anc5	0	0
+1:cluster6:c5_535550543348	0	0
+1:Anc6:Anc6	0	0
+1:cluster9:c6_535550543348	3	0
+1:Anc7:Anc7	4	0
+1:cluster10:c7_535550543348	8	4
+1:cluster7:c8_535550543348	4	4
+
+OG:	247	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_535741503730	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_535741503730	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_535741503730	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_535741503730	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_535741503730	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_535741503730	9	9
+1:cluster7:c8_535741503730	9	9
+
+OG:	248	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_53594b	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_53594b	3	3
+1:Anc3:Anc3	9	3
+1:cluster2:c3_53594b	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_53594b	2	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_53594b	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_53594b	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_53594b	9	9
+1:cluster7:c8_53594b	9	9
+
+OG:	249	0	11	loss=3	loss_genetree=3
+1:cluster8:c1_53594e47415031	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_53594e47415031	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_53594e47415031	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_53594e47415031	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_53594e47415031	1	1
+
+OG:	250	1	11	loss=3	loss_genetree=3
+1:cluster8:c1_53594e4a32	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_53594e4a32	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_53594e4a32	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_53594e4a32	4	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_53594e4a32	1	1
+
+OG:	251	0	8	loss=6	loss_genetree=6
+1:cluster8:c1_535950	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_535950	1	1
+
+OG:	252	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_5441463135	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_5441463135	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_5441463135	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_5441463135	0	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_5441463135	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_5441463135	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_5441463135	7	7
+1:cluster7:c8_5441463135	9	7
+
+OG:	253	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_544152425031	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_544152425031	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_544152425031	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_544152425031	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_544152425031	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_544152425031	5	5
+1:cluster7:c8_544152425031	5	5
+
+OG:	254	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_5442434b	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	3	1
+1:cluster2:c3_5442434b	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_5442434b	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_5442434b	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_5442434b	3	3
+1:cluster7:c8_5442434b	3	3
+
+OG:	255	1	10	loss=4	loss_genetree=4
+1:cluster8:c1_54424c3158	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_54424c3158	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_54424c3158	1	4
+1:Anc6:Anc6	4	4
+1:Anc7:Anc7	4	4
+1:cluster7:c8_54424c3158	4	4
+
+OG:	256	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_5442504c31	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_5442504c31	0	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_5442504c31	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_5442504c31	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_5442504c31	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_5442504c31	9	9
+1:cluster7:c8_5442504c31	9	9
+
+OG:	257	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_5446445031	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_5446445031	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_5446445031	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_5446445031	9	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_5446445031	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_5446445031	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_5446445031	7	7
+1:cluster7:c8_5446445031	9	7
+
+OG:	258	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_544d454d323539	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_544d454d323539	6	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_544d454d323539	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_544d454d323539	1	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_544d454d323539	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_544d454d323539	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_544d454d323539	9	9
+1:cluster7:c8_544d454d323539	9	9
+
+OG:	259	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_544d454d333842	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_544d454d333842	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_544d454d333842	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_544d454d333842	9	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_544d454d333842	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_544d454d333842	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_544d454d333842	7	7
+1:cluster7:c8_544d454d333842	9	7
+
+OG:	260	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_544d504f	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_544d504f	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_544d504f	7	7
+1:Anc4:Anc4	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_544d504f	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_544d504f	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_544d504f	7	7
+1:cluster7:c8_544d504f	9	7
+
+OG:	261	1	11	loss=3	loss_genetree=3
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_5450434e32	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_5450434e32	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_5450434e32	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_5450434e32	3	4
+1:cluster7:c8_5450434e32	4	4
+
+OG:	262	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_545241464431	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_545241464431	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_545241464431	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_545241464431	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_545241464431	2	2
+1:cluster7:c8_545241464431	0	2
+
+OG:	263	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_5452494d3136	2	2
+1:Anc2:Anc2	2	2
+1:cluster3:c2_5452494d3136	8	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_5452494d3136	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_5452494d3136	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_5452494d3136	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_5452494d3136	4	2
+1:cluster7:c8_5452494d3136	2	2
+
+OG:	264	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_5452494d3639	3	3
+1:Anc2:Anc2	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_5452494d3639	3	3
+1:Anc4:Anc4	3	3
+1:cluster1:c4_5452494d3639	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_5452494d3639	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_5452494d3639	3	3
+1:Anc7:Anc7	3	3
+1:cluster7:c8_5452494d3639	3	3
+
+OG:	265	0	10	loss=4	loss_genetree=4
+1:cluster8:c1_5452494d39	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_5452494d39	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_5452494d39	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_5452494d39	1	1
+
+OG:	266	1	11	loss=3	loss_genetree=3
+1:cluster8:c1_5452505331	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_5452505331	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_5452505331	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_5452505331	2	1
+1:cluster7:c8_5452505331	1	1
+
+OG:	267	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_5452505632	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_5452505632	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_5452505632	5	5
+1:Anc4:Anc4	5	5
+1:cluster1:c4_5452505632	0	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_5452505632	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_5452505632	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_5452505632	5	5
+1:cluster7:c8_5452505632	5	5
+
+OG:	268	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_5452524150	4	4
+1:Anc2:Anc2	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_5452524150	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_5452524150	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_5452524150	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_5452524150	4	4
+1:cluster7:c8_5452524150	4	4
+
+OG:	269	2	12	loss=2	loss_genetree=2
+1:cluster8:c1_554c4b34	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_554c4b34	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_554c4b34	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_554c4b34	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_554c4b34	6	2
+1:cluster7:c8_554c4b34	0	2
+
+OG:	270	3	14	loss=0	loss_genetree=0
+1:cluster8:c1_554e433530	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_554e433530	0	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_554e433530	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_554e433530	3	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_554e433530	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_554e433530	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_554e433530	9	9
+1:cluster7:c8_554e433530	9	9
+
+OG:	271	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_5553503436	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_5553503436	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_5553503436	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_5553503436	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_5553503436	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_5553503436	5	3
+1:cluster7:c8_5553503436	3	3
+
+OG:	272	4	13	loss=1	loss_genetree=1
+1:cluster8:c1_56494c4c	1	1
+1:Anc2:Anc2	1	1
+1:cluster3:c2_56494c4c	3	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_56494c4c	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_56494c4c	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_56494c4c	6	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_56494c4c	2	2
+1:cluster7:c8_56494c4c	4	2
+
+OG:	273	0	10	loss=4	loss_genetree=4
+1:cluster8:c1_565053333743	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_565053333743	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_565053333743	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_565053333743	1	1
+
+OG:	274	2	11	loss=3	loss_genetree=3
+1:cluster8:c1_565349473130	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_565349473130	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_565349473130	1	1
+1:Anc6:Anc6	3	1
+1:Anc7:Anc7	3	3
+1:cluster10:c7_565349473130	5	3
+1:cluster7:c8_565349473130	3	3
+
+OG:	275	3	12	loss=2	loss_genetree=2
+1:cluster8:c1_594541545332	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_594541545332	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_594541545332	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_594541545332	6	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_594541545332	2	2
+1:cluster7:c8_594541545332	0	2
+
+OG:	276	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a42544232	4	4
+1:Anc2:Anc2	4	4
+1:cluster3:c2_5a42544232	4	4
+1:Anc3:Anc3	8	4
+1:cluster2:c3_5a42544232	8	8
+1:Anc4:Anc4	8	8
+1:Anc5:Anc5	8	8
+1:cluster6:c5_5a42544232	8	8
+1:Anc6:Anc6	8	8
+1:cluster9:c6_5a42544232	8	8
+1:Anc7:Anc7	8	8
+1:cluster10:c7_5a42544232	6	8
+1:cluster7:c8_5a42544232	8	8
+
+OG:	277	3	12	loss=2	loss_genetree=2
+1:cluster8:c1_5a465031	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_5a465031	3	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_5a465031	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_5a465031	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_5a465031	1	2
+1:cluster7:c8_5a465031	2	2
+
+OG:	278	0	9	loss=5	loss_genetree=5
+1:cluster8:c1_5a46503238	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_5a46503238	1	1
+1:Anc6:Anc6	1	1
+1:Anc7:Anc7	1	1
+1:cluster7:c8_5a46503238	1	1
+
+OG:	279	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_5a465033364c32	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_5a465033364c32	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_5a465033364c32	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_5a465033364c32	8	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_5a465033364c32	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_5a465033364c32	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_5a465033364c32	7	7
+1:cluster7:c8_5a465033364c32	7	7
+
+OG:	280	2	10	loss=4	loss_genetree=4
+1:cluster8:c1_5a46503639	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_5a46503639	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_5a46503639	1	2
+1:cluster7:c8_5a46503639	2	2
+
+OG:	281	1	7	loss=7	loss_genetree=7
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	3	1
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:Anc6:Anc6	3	3
+1:Anc7:Anc7	3	3
+1:cluster7:c8_5a46504d31	3	3
+
+OG:	282	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4d594e443131	5	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_5a4d594e443131	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_5a4d594e443131	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_5a4d594e443131	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_5a4d594e443131	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_5a4d594e443131	5	5
+1:cluster7:c8_5a4d594e443131	5	5
+
+OG:	283	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4e46313231	4	4
+1:Anc2:Anc2	4	4
+1:cluster3:c2_5a4e46313231	4	4
+1:Anc3:Anc3	4	4
+1:cluster2:c3_5a4e46313231	4	4
+1:Anc4:Anc4	4	4
+1:Anc5:Anc5	4	4
+1:cluster6:c5_5a4e46313231	4	4
+1:Anc6:Anc6	4	4
+1:cluster9:c6_5a4e46313231	4	4
+1:Anc7:Anc7	4	4
+1:cluster10:c7_5a4e46313231	4	4
+1:cluster7:c8_5a4e46313231	4	4
+
+OG:	284	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_5a4e46313431	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_5a4e46313431	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_5a4e46313431	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_5a4e46313431	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_5a4e46313431	1	1
+1:cluster7:c8_5a4e46313431	1	1
+
+OG:	285	1	7	loss=7	loss_genetree=7
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster7:c8_5a4e46323835	2	2
+
+OG:	286	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_5a4e46333834	5	5
+1:Anc2:Anc2	5	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_5a4e46333834	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_5a4e46333834	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_5a4e46333834	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_5a4e46333834	5	5
+1:cluster7:c8_5a4e46333834	5	5
+
+OG:	287	2	14	loss=0	loss_genetree=0
+1:cluster8:c1_5a4e46333934	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_5a4e46333934	6	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_5a4e46333934	9	9
+1:Anc4:Anc4	9	9
+1:cluster1:c4_5a4e46333934	1	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_5a4e46333934	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_5a4e46333934	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_5a4e46333934	9	9
+1:cluster7:c8_5a4e46333934	9	9
+
+OG:	288	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4e46333935	8	8
+1:Anc2:Anc2	8	8
+1:cluster3:c2_5a4e46333935	8	8
+1:Anc3:Anc3	8	8
+1:cluster2:c3_5a4e46333935	8	8
+1:Anc4:Anc4	8	8
+1:Anc5:Anc5	8	8
+1:cluster6:c5_5a4e46333935	8	8
+1:Anc6:Anc6	8	8
+1:cluster9:c6_5a4e46333935	8	8
+1:Anc7:Anc7	8	8
+1:cluster10:c7_5a4e46333935	8	8
+1:cluster7:c8_5a4e46333935	8	8
+
+OG:	289	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4e46343239	2	2
+1:Anc2:Anc2	2	2
+1:cluster3:c2_5a4e46343239	8	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_5a4e46343239	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_5a4e46343239	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_5a4e46343239	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_5a4e46343239	2	2
+1:cluster7:c8_5a4e46343239	0	2
+
+OG:	290	2	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4e463434	4	5
+1:Anc2:Anc2	5	5
+1:cluster3:c2_5a4e463434	1	5
+1:Anc3:Anc3	5	5
+1:cluster2:c3_5a4e463434	5	5
+1:Anc4:Anc4	5	5
+1:Anc5:Anc5	5	5
+1:cluster6:c5_5a4e463434	5	5
+1:Anc6:Anc6	5	5
+1:cluster9:c6_5a4e463434	5	5
+1:Anc7:Anc7	5	5
+1:cluster10:c7_5a4e463434	5	5
+1:cluster7:c8_5a4e463434	5	5
+
+OG:	291	0	12	loss=2	loss_genetree=2
+1:cluster8:c1_5a4e46343435	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	1	1
+1:cluster2:c3_5a4e46343435	1	1
+1:Anc4:Anc4	1	1
+1:Anc5:Anc5	1	1
+1:cluster6:c5_5a4e46343435	1	1
+1:Anc6:Anc6	1	1
+1:cluster9:c6_5a4e46343435	1	1
+1:Anc7:Anc7	1	1
+1:cluster10:c7_5a4e46343435	1	1
+1:cluster7:c8_5a4e46343435	1	1
+
+OG:	292	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4e46353132	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_5a4e46353132	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_5a4e46353132	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_5a4e46353132	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_5a4e46353132	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_5a4e46353132	5	3
+1:cluster7:c8_5a4e46353132	3	3
+
+OG:	293	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_5a4e46353830	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_5a4e46353830	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_5a4e46353830	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_5a4e46353830	7	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_5a4e46353830	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_5a4e46353830	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_5a4e46353830	7	7
+1:cluster7:c8_5a4e46353830	9	7
+
+OG:	294	2	11	loss=3	loss_genetree=3
+1:cluster8:c1_5a4e46353837	1	1
+1:Anc2:Anc2	1	1
+1:Anc3:Anc3	2	1
+1:cluster2:c3_5a4e46353837	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_5a4e46353837	2	2
+1:Anc6:Anc6	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_5a4e46353837	2	2
+1:cluster7:c8_5a4e46353837	0	2
+
+OG:	295	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4e46353935	2	2
+1:Anc2:Anc2	2	2
+1:cluster3:c2_5a4e46353935	0	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_5a4e46353935	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_5a4e46353935	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_5a4e46353935	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_5a4e46353935	2	2
+1:cluster7:c8_5a4e46353935	2	2
+
+OG:	296	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4e46363532	2	2
+1:Anc2:Anc2	2	2
+1:cluster3:c2_5a4e46363532	9	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_5a4e46363532	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_5a4e46363532	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_5a4e46363532	2	2
+1:Anc7:Anc7	2	2
+1:cluster10:c7_5a4e46363532	2	2
+1:cluster7:c8_5a4e46363532	2	2
+
+OG:	297	1	12	loss=2	loss_genetree=2
+1:cluster8:c1_5a4e46363638	2	2
+1:Anc2:Anc2	2	2
+1:Anc3:Anc3	2	2
+1:cluster2:c3_5a4e46363638	2	2
+1:Anc4:Anc4	2	2
+1:Anc5:Anc5	2	2
+1:cluster6:c5_5a4e46363638	2	2
+1:Anc6:Anc6	2	2
+1:cluster9:c6_5a4e46363638	2	2
+1:Anc7:Anc7	4	2
+1:cluster10:c7_5a4e46363638	4	4
+1:cluster7:c8_5a4e46363638	4	4
+
+OG:	298	1	14	loss=0	loss_genetree=0
+1:cluster8:c1_5a4e46373036	7	7
+1:Anc2:Anc2	7	7
+1:cluster3:c2_5a4e46373036	7	7
+1:Anc3:Anc3	7	7
+1:cluster2:c3_5a4e46373036	7	7
+1:Anc4:Anc4	7	7
+1:cluster1:c4_5a4e46373036	6	7
+1:Anc5:Anc5	7	7
+1:cluster6:c5_5a4e46373036	7	7
+1:Anc6:Anc6	7	7
+1:cluster9:c6_5a4e46373036	7	7
+1:Anc7:Anc7	7	7
+1:cluster10:c7_5a4e46373036	7	7
+1:cluster7:c8_5a4e46373036	7	7
+
+OG:	299	1	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4e46373541	6	6
+1:Anc2:Anc2	6	6
+1:cluster3:c2_5a4e46373541	6	6
+1:Anc3:Anc3	9	6
+1:cluster2:c3_5a4e46373541	9	9
+1:Anc4:Anc4	9	9
+1:Anc5:Anc5	9	9
+1:cluster6:c5_5a4e46373541	9	9
+1:Anc6:Anc6	9	9
+1:cluster9:c6_5a4e46373541	9	9
+1:Anc7:Anc7	9	9
+1:cluster10:c7_5a4e46373541	9	9
+1:cluster7:c8_5a4e46373541	9	9
+
+OG:	300	0	13	loss=1	loss_genetree=1
+1:cluster8:c1_5a4e463931	3	3
+1:Anc2:Anc2	3	3
+1:cluster3:c2_5a4e463931	3	3
+1:Anc3:Anc3	3	3
+1:cluster2:c3_5a4e463931	3	3
+1:Anc4:Anc4	3	3
+1:Anc5:Anc5	3	3
+1:cluster6:c5_5a4e463931	3	3
+1:Anc6:Anc6	3	3
+1:cluster9:c6_5a4e463931	3	3
+1:Anc7:Anc7	3	3
+1:cluster10:c7_5a4e463931	3	3
+1:cluster7:c8_5a4e463931	3	3
+

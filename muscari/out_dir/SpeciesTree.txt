@@ -1,0 +1,14 @@
+cluster8	left	Anc1
+Anc2	right	Anc1
+cluster3	left	Anc2
+Anc3	right	Anc2
+cluster2	left	Anc3
+Anc4	right	Anc3
+cluster1	left	Anc4
+Anc5	right	Anc4
+cluster6	left	Anc5
+Anc6	right	Anc5
+cluster9	left	Anc6
+Anc7	right	Anc6
+cluster10	left	Anc7
+cluster7	right	Anc7

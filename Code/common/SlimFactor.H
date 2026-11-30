@@ -4,6 +4,8 @@
 #include <iostream>
 #include<unordered_set>
 #include<unordered_map>
+#include <utility>
+#include <vector>
 #include "CommonTypes.H"
 
 using namespace std;
@@ -19,5 +21,6 @@ class SlimFactor
 		int fId;
 		double mbScore;
         unordered_set<int> mergedMB;
+        vector<pair<int, double>> weights;
 };
 #endif

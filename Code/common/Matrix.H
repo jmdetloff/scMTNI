@@ -37,7 +37,7 @@ class Matrix
 
 		int setValue(double,int,int);
 		int setAllValues(double);
-		double getValue(int,int);
+		double getValue(int,int) const;
     
 		Matrix* invMatrix(); 		
 		Matrix* invMatrix(gsl_matrix*,gsl_permutation*); 		

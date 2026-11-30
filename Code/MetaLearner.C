@@ -14,6 +14,7 @@
 #include <cstring>
 #include <fstream>
 #include <iostream>
+#include <limits>
 #include <math.h>
 #include <string>
 #include <vector>
@@ -31,6 +32,7 @@
 #include "SpeciesDistance.H"
 #include "SpeciesDataManager.H"
 #include "MetaLearner.H"
+#include "ModulesReader.H"
 
 using namespace std::chrono;
 using namespace std;
@@ -55,6 +57,11 @@ int MetaLearner::setInputFName(const char *aFName)
 {
     inputFName = aFName;
     return 0;
+}
+
+void MetaLearner::setModulesPath(const char *aFName)
+{
+    modulesPath = aFName;
 }
 
 int MetaLearner::setMaxFactorSize(int aVal)
@@ -161,6 +168,11 @@ int MetaLearner::init()
 {
     cout << "MetaLearner::init() read:" << inputFName << endl;
 
+    unordered_map<string, unordered_map<string, int>> modules;
+    if (!modulesPath.empty()) {
+        modules = ModulesReader::readModules(modulesPath);
+    }
+
     ifstream inFile(inputFName);
     string buffer;
 
@@ -175,50 +187,34 @@ int MetaLearner::init()
         buffer.erase(buffer.find_last_not_of(" \n\r\t") + 1);
 
         vector<string> strs = Utils::split(buffer, '\t');
-        initSpeciesData(strs[0], strs[1], strs[2], strs[3]);
+        string speciesName = strs[0];
+
+        initSpeciesData(speciesName, strs[1], strs[2], strs[3], modules[speciesName]);
     }
     inFile.close();
     cout << "-------------------------------------------------------------" << endl;
     return 0;
 }
 
-void MetaLearner::initSpeciesData(string speciesName, string tableFileName, string outputLoc, string motifNetwork)
+void MetaLearner::initSpeciesData(string speciesName, string tableFileName, string outputLoc, string motifNetwork, unordered_map<string, int> modules)
 {
     char foldOutputDirCmd[1024];
     sprintf(foldOutputDirCmd, "mkdir -p %s", outputLoc.c_str());
     system(foldOutputDirCmd);
 
-    PotentialManager *potMgr = new PotentialManager;
-    potMgr->loadEvidenceFromTable(tableFileName, variableList);
-
     SpeciesDataManager *spMgr = new SpeciesDataManager;
-    spMgr->setPotentialManager(potMgr);
+    spMgr->initPotentialManager(tableFileName, variableList);
     spMgr->setOutputLoc(outputLoc.c_str());
     spMgr->setMotifNetwork(motifNetwork.c_str());
+    spMgr->setModules(modules);
     speciesDataSet.push_back(spMgr);
 
     int datasetID = speciesDataSet.size() - 1;
     speciesNameIDMap[speciesName] = datasetID;
 
+    initGlobalScore += spMgr->computeEmptyGraphScore(regulatorList, beta1, beta2);
+
     cout << datasetID << "=" << speciesName << " motifNetwork=" << motifNetwork << endl;
-
-    unordered_map<int, double> varNeighborhoodPrior;
-    unordered_map<int, unordered_map<int, double>> edgePresenceProb;
-
-    VariableManager *varMgr = potMgr->getVariableManager();
-    vector<Variable*>& variableSet = varMgr->getVariableSet();
-    for (int i = 0; i < variableSet.size(); i++) {
-        Variable *target = variableSet[i];
-        SlimFactor *sFactor = spMgr->getFactor(target->getID());
-        double pll = potMgr->computeUnivariateLL(sFactor->fId);
-        double priorScore = precomputePerSpeciesPrior(datasetID, target, spMgr, edgePresenceProb);
-        varNeighborhoodPrior[sFactor->fId] = priorScore;
-        sFactor->mbScore = pll + priorScore;
-        initGlobalScore = initGlobalScore + pll + priorScore;
-    }
-
-    varNeighborhoodPrior_PerSpecies.push_back(varNeighborhoodPrior);
-    edgePresenceProb_PerSpecies.push_back(edgePresenceProb);
 }
 
 void MetaLearner::start()
@@ -234,34 +230,70 @@ void MetaLearner::start()
         speciesData->createConditionSets();
     }
 
-    int iter = 0;
-    bool notConverged = true;
+    bool clearGraphAfterRefiningModules = false;
+    const int maxPasses = clearGraphAfterRefiningModules ? 10 : 10;
 
-    // hardcode 100 iterations for now
-    while (notConverged && iter < 100) {
+    for (int pass = 0; pass < maxPasses; ++pass) {
+        bool converged = false;
+        for (int iter = 0; iter < 100 && !converged; ++iter) {
+            vector<MetaMove> moves = INDEP ? collectMoves_INDEP() : collectMoves();
 
-        // collect the candidate edges
-        vector<MetaMove> moves = INDEP ? collectMoves_INDEP() : collectMoves();
+            double scoreChange = 0;
+            double priorChange = 0;
+            makeMoves(moves, scoreChange, priorChange);
+            currGlobalScore += scoreChange;
+            converged = scoreChange <= convThreshold;
 
-        double scoreChange = 0;
-        double priorChange = 0;
-        makeMoves(moves, scoreChange, priorChange);
-
-        if (scoreChange <= convThreshold) {
-            notConverged = false;
+            double vm, rss;
+            process_mem_usage(vm, rss);
+            cout << "PASS " << pass + 1 << " ITERATION " << iter << " newScore=" << currGlobalScore << " diffscore=" << scoreChange << " priorChange=" << priorChange << " successfulMoves=" << moves.size() << endl;
         }
 
-        currGlobalScore += scoreChange;
+        if (!converged) {
+            break;
+        }
 
-        double vm, rss;
-        process_mem_usage(vm, rss);
-        cout << "ITERATION " << iter << " newScore=" << currGlobalScore << " diffscore=" << scoreChange << " priorChange=" << priorChange << " successfulMoves=" << moves.size() << endl;
+        // In restart mode, refine only when another pass can fit the new modules.
+        if (clearGraphAfterRefiningModules && pass + 1 == maxPasses) {
+            break;
+        }
 
-        iter++;
+        double previousScore = currGlobalScore;
+        currGlobalScore = 0.0;
+        for (SpeciesDataManager* species : speciesDataSet) {
+            currGlobalScore += species->rebuildModules();
+        }
+
+        double refinementChange = currGlobalScore - previousScore;
+        cout << "PASS " << pass + 1 << " MODULE REFINEMENT newScore=" << currGlobalScore << " diffscore=" << refinementChange << endl;
+
+        if (clearGraphAfterRefiningModules) {
+            currGlobalScore = 0.0;
+            for (SpeciesDataManager* species : speciesDataSet) {
+                currGlobalScore += species->resetGraph(regulatorList, beta1, beta2);
+            }
+            if (!INDEP) {
+                precomputeEmptyGraphPrior();
+            }
+            cout << "PASS " << pass + 1 << " GRAPH RESET newScore=" << currGlobalScore << endl;
+            continue;
+        }
+
+        // A fresh sum can differ slightly from the accumulated score due to rounding.
+        double scoreScale = fmax(1.0, fabs(previousScore));
+        double tolerance = 64 * numeric_limits<double>::epsilon() * scoreScale;
+        if (fabs(refinementChange) <= tolerance) {
+            break;
+        }
     }
 
     dumpAllGraphs(maxFactorSize);
     cout << "Final Score " << currGlobalScore << endl;
+    double scoreWithoutModules = 0.0;
+    for (SpeciesDataManager* species : speciesDataSet) {
+        scoreWithoutModules += species->computeGraphScore(0.0);
+    }
+    cout << "Final Score (without modules) " << scoreWithoutModules << endl;
     showModelParameters();
 
     auto stop = high_resolution_clock::now();
@@ -296,27 +328,6 @@ void MetaLearner::precomputeEmptyGraphPrior()
     }
 }
 
-double MetaLearner::precomputePerSpeciesPrior(int specID, Variable *target, SpeciesDataManager *sdm, unordered_map<int, unordered_map<int, double>> &edgePresenceProb)
-{
-    VariableManager *vMgr = sdm->getVariableManager();
-    int targetID = target->getID();
-    double neighborhoodPrior = 0;
-    for (int i = 0; i < regulatorList.size(); i++) {
-        int regID = regulatorList[i];
-        Variable *regulatorVar = vMgr->getVariable(regID);
-
-        // Confirm that the regulator exists in this species' dataset, and that it isnt the target.
-        if (regulatorVar == nullptr || regID == targetID) {
-            continue;
-        }
-
-        double initPrior = getEdgePrior(regID, targetID, sdm);
-        edgePresenceProb[regID][targetID] = initPrior;
-        neighborhoodPrior += log(1 - initPrior);
-    }
-    return neighborhoodPrior;
-}
-
 vector<MetaMove> MetaLearner::collectMoves()
 {
     vector<MetaMove> moveSet;
@@ -336,81 +347,13 @@ void MetaLearner::collectMovesForTarget(int targetID, vector<MetaMove>& moveSet)
 
     for (int specID = 0; specID < numSpecies; specID++)
     {
+        unordered_map<int, double> scores;
+        unordered_map<int, double> scoreImprovements;
         SpeciesDataManager *sdm = speciesDataSet[specID];
-        PotentialManager *potMgr = sdm->getPotentialManager();
-        SlimFactor *targetFactor = sdm->getFactor(targetID);
+        sdm->computeCandidateScores(targetID, maxFactorSize, regulatorList, scores, scoreImprovements);
 
-        // Ensure that the target is present in this species' dataset.
-        if (targetFactor == nullptr) {
-            continue;
-        }
-
-        // If the target already has the max num edges, no need to test new candidates.
-        if (targetFactor->mergedMB.size() >= maxFactorSize) {
-            continue;
-        }
-
-        unordered_map<int, double> &varNeighborhoodPrior = varNeighborhoodPrior_PerSpecies[specID];
-        unordered_map<int, unordered_map<int, double>> &edgePresenceProb = edgePresenceProb_PerSpecies[specID];
-
-        double existingParentPlus = 0;
-        double existingParentMinus = 0;
-        for (auto mIter = targetFactor->mergedMB.begin(); mIter != targetFactor->mergedMB.end(); mIter++) {
-            double p = edgePresenceProb[*mIter][targetFactor->fId];
-            if (p == 0 || p == 1) {
-                continue;
-            }
-            existingParentMinus += log(1 - p);
-            existingParentPlus += log(p);
-        }
-
-        double existingParentsPrior = varNeighborhoodPrior[targetFactor->fId] + existingParentPlus - existingParentMinus;
-
-        // Collect the current set of parents
-        vector<int> parentIDs;
-        for (int parentID : targetFactor->mergedMB) {
-            parentIDs.push_back(parentID);
-        }
-
-        // Collect all the candidate parents
-        vector<int> candidateParents;
-        for (int regID : regulatorList) {
-
-            // A target is not a candidate regulator for itself.
-            if (targetID == regID) {
-                continue;
-            }
-
-            // If the edge has already been added for this species, it is not a candidate
-            if (targetFactor->mergedMB.find(regID) != targetFactor->mergedMB.end()) {
-                continue;
-            }
-
-            SlimFactor *regFactor = sdm->getFactor(regID);
-            if (regFactor == nullptr) {
-                continue;
-            }
-
-            candidateParents.push_back(regID);
-        }
-
-        unordered_map<int, double> candidatePLLs;
-        potMgr->computeLLs(targetID, parentIDs, candidateParents, candidatePLLs);
-
-        for (int regulatorID : candidateParents) {
-
-            double candidateEdgeProb = edgePresenceProb[regulatorID][targetFactor->fId];
-            double candidatePrior = existingParentsPrior;
-            if (candidateEdgeProb != 0 && candidateEdgeProb != 1) {
-                candidatePrior += log(candidateEdgeProb);
-                candidatePrior -= log(1 - candidateEdgeProb);
-            }
-
-            double newScore = candidatePLLs[regulatorID] + candidatePrior;
-
-            speciesScores[specID][regulatorID] = newScore;
-            speciesScoreImprovements[specID][regulatorID] = newScore - targetFactor->mbScore;
-        }
+        speciesScores[specID] = scores;
+        speciesScoreImprovements[specID] = scoreImprovements;
     }
 
     // For each regulator, first we score the edge for each species individually, and then
@@ -535,86 +478,18 @@ vector<MetaMove> MetaLearner::collectMoves_INDEP()
 bool MetaLearner::findBestIndependentMove(int speciesID, int targetID, MetaMove& outMove)
 {
     SpeciesDataManager *sdm = speciesDataSet[speciesID];
-    VariableManager *vMgr = sdm->getVariableManager();
 
-    // Ensure that the target is present in this species' dataset.
-    Variable *target = vMgr->getVariable(targetID);
-    if (target == nullptr) {
-        return false;
-    }
+    unordered_map<int, double> scores;
+    unordered_map<int, double> scoreImprovements;
+    sdm->computeCandidateScores(targetID, maxFactorSize, regulatorList, scores, scoreImprovements);
 
-    SlimFactor *targetFactor = sdm->getFactor(targetID);
-
-    // If the target already has the max num edges, continue.
-    if (targetFactor->mergedMB.size() >= maxFactorSize) {
-        return false;
-    }
-
-    // Collect the current set of parents
-    vector<int> parentIDs;
-    for (int parentID : targetFactor->mergedMB) {
-        parentIDs.push_back(parentID);
-    }
-
-    // Collect candidate parents
-    vector<int> candidateParents;
-    for (int regulatorID : regulatorList) {
-
-        if (targetID == regulatorID) {
-            continue;
-        }
-
-        // Ensure regulator exists in this species' dataset.
-        Variable *regulator = vMgr->getVariable(regulatorID);
-        if (regulator == nullptr) {
-            continue;
-        }
-
-        // If the edge already exists in the MB of sFactor continue
-        if (targetFactor->mergedMB.find(regulatorID) != targetFactor->mergedMB.end()) {
-            continue;
-        }
-
-        candidateParents.push_back(regulatorID);
-    }
-
-    PotentialManager *potMgr = sdm->getPotentialManager();
-
-    unordered_map<int, double> candidatePLLs;
-    potMgr->computeLLs(targetID, parentIDs, candidateParents, candidatePLLs);
-
-    unordered_map<int, double> &varNeighborhoodPrior = varNeighborhoodPrior_PerSpecies[speciesID];
-    unordered_map<int, unordered_map<int, double>> &edgePresenceProb = edgePresenceProb_PerSpecies[speciesID];
-
-    double existingParentPlus = 0;
-    double existingParentMinus = 0;
-    for (auto mIter = targetFactor->mergedMB.begin(); mIter != targetFactor->mergedMB.end(); mIter++) {
-        double p = edgePresenceProb[*mIter][targetFactor->fId];
-        if (p == 0 || p == 1) {
-            continue;
-        }
-        existingParentMinus += log(1 - p);
-        existingParentPlus += log(p);
-    }
-
-    double existingParentsPrior = varNeighborhoodPrior[targetFactor->fId] + existingParentPlus - existingParentMinus;
-
-    double bestScore = targetFactor->mbScore;
+    double bestImprovement = 0;
     int bestRegulatorID = -1;
 
-    for (int regulatorID : candidateParents) {
-
-        double candidateEdgeProb = edgePresenceProb[regulatorID][targetFactor->fId];
-        double candidatePrior = existingParentsPrior;
-        if (candidateEdgeProb != 0 && candidateEdgeProb != 1) {
-            candidatePrior += log(candidateEdgeProb);
-            candidatePrior -= log(1 - candidateEdgeProb);
-        }
-
-        double newScore = candidatePLLs[regulatorID] + candidatePrior;
-
-        if (newScore > bestScore) {
-            bestScore = newScore;
+    for (int regulatorID : regulatorList) {
+        double scoreImprovement = scoreImprovements[regulatorID];
+        if (scoreImprovement > bestImprovement) {
+            bestImprovement = scoreImprovement;
             bestRegulatorID = regulatorID;
         }
     }
@@ -626,34 +501,10 @@ bool MetaLearner::findBestIndependentMove(int speciesID, int targetID, MetaMove&
     outMove.setConditionSetInd(speciesID);
     outMove.setTargetID(targetID);
     outMove.setTFID(bestRegulatorID);
-    outMove.setTargetMBScore(bestScore);
-    outMove.setScoreImprovement(bestScore - targetFactor->mbScore);
+    outMove.setTargetMBScore(scores[bestRegulatorID]);
+    outMove.setScoreImprovement(scoreImprovements[bestRegulatorID]);
 
     return true;
-}
-
-double MetaLearner::getEdgePrior(int tfID, int targetID, SpeciesDataManager *sdm)
-{
-    double motifweight = 0;
-
-    // Pull weight from the motif network, if it exists.
-    unordered_map<int, unordered_map<int, double> *> &motifNetwork = sdm->getMotifNetwork();
-    if (motifNetwork.find(tfID) != motifNetwork.end()) {
-        unordered_map<int, double> *values = motifNetwork[tfID];
-        if (values->find(targetID) != values->end()) {
-            motifweight = (*values)[targetID];
-        }
-    }
-
-    // prior probability between regulator j and target k as a logistic function
-    double fwt = motifweight * beta2;
-    double prior = 1 / (1 + exp(-1 * (beta1 + fwt)));
-
-    // Don't allow prior to be 1 or 0.
-    prior = (prior < 1e-6) ? 1e-6 : prior;
-    prior = (prior == 1) ? 1 - 1e-6 : prior;
-
-    return prior;
 }
 
 void MetaLearner::makeMoves(vector<MetaMove>& moveSet, double& scoreChange, double& priorChange)
@@ -666,10 +517,9 @@ void MetaLearner::makeMoves(vector<MetaMove>& moveSet, double& scoreChange, doub
         int specID = move.getConditionSetInd();
         int regulatorID = move.getTFID();
         int targetID = move.getTargetID();
+
         SpeciesDataManager *sdm = speciesDataSet[specID];
-        SlimFactor *targetFactor = sdm->getFactor(targetID);
-        targetFactor->mergedMB.insert(regulatorID);
-        targetFactor->mbScore = move.getTargetMBScore();
+        sdm->addParent(regulatorID, targetID, move.getTargetMBScore());
 
         pair<int, int> pairKey(regulatorID, targetID);
 

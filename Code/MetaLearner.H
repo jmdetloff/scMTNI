@@ -24,6 +24,7 @@ class MetaLearner
 
 		int init();
 		int setInputFName(const char*);
+		void setModulesPath(const char*);
 		int setMaxFactorSize(int);
 		int setConvergenceThreshold(double);
 
@@ -40,12 +41,11 @@ class MetaLearner
 		int setINDEP();
 
 	private:
-		void initSpeciesData(string speciesName, string tableFileName, string outputLoc, string motifNetwork);
+		void initSpeciesData(string speciesName, string tableFileName, string outputLoc, string motifNetwork, unordered_map<string, int> modules);
 		int addVariable(string varName);
 		void showModelParameters();
 		void process_mem_usage(double& vm_usage, double& resident_set);
 		void precomputeEmptyGraphPrior();
-		double precomputePerSpeciesPrior(int specID, Variable* target, SpeciesDataManager* sdm, unordered_map<int, unordered_map<int, double>> &edgePresenceProb);
 
 		vector<MetaMove> collectMoves();
 		void collectMovesForTarget(int targetID, vector<MetaMove>& moveSet);
@@ -55,25 +55,22 @@ class MetaLearner
 		bool findBestIndependentMove(int speciesID, int targetID, MetaMove& outMove);
 
 		void makeMoves(vector<MetaMove>& moveSet, double& scoreChange, double& priorChange);
-		double getEdgePrior(int tfID, int targetID, SpeciesDataManager*);
 		int dumpAllGraphs(int);
 
-		unordered_map<string,int> speciesNameIDMap;
+		unordered_map<string, int> speciesNameIDMap;
 		vector<SpeciesDataManager*> speciesDataSet;
 		int maxFactorSize;
 		string inputFName;
+		string modulesPath;
 		double convThreshold;
 		unordered_map<int, unordered_map<int, double>> edgePriors;
 		SpeciesDistance* speciesData;
 		vector<int> targetList;
 		vector<int> regulatorList;
 		vector<string> variableList;
-		vector<unordered_map<int, double>> varNeighborhoodPrior_PerSpecies;
-		vector<unordered_map<int, unordered_map<int, double>>> edgePresenceProb_PerSpecies;
 		double beta1;
 		double beta2;
 		bool INDEP;
 		double initGlobalScore;
-		double edgePresenceProb;
 };
 #endif
