@@ -34,11 +34,12 @@ SpeciesDataManager::getFactor(int varID)
 }
 
 void
-SpeciesDataManager::setPotentialManager(PotentialManager* aPtr)
+SpeciesDataManager::initPotentialManager(string fileName, const vector<string>& variableList)
 {
-	potMgr = aPtr;
+	potMgr = new PotentialManager;
+	potMgr->loadEvidenceFromTable(fileName, variableList);
 
-	VariableManager *varManager = aPtr->getVariableManager();
+	VariableManager *varManager = potMgr->getVariableManager();
 	vector<Variable*>& variableSet = varManager->getVariableSet();
 
     for(int i = 0; i < variableSet.size(); i++) {
@@ -137,8 +138,97 @@ SpeciesDataManager::getOutputLoc()
 	return outputLoc;
 }
 
-unordered_map<int,unordered_map<int,double>*>&
-SpeciesDataManager::getMotifNetwork()
+double
+SpeciesDataManager::getExistingParentsPrior(int targetID)
 {
-	return motifNetwork;
+	SlimFactor *targetFactor = getFactor(targetID);
+
+	double existingParentPlus = 0;
+	double existingParentMinus = 0;
+	for (auto mIter = targetFactor->mergedMB.begin(); mIter != targetFactor->mergedMB.end(); mIter++) {
+		double p = edgePresenceProbs[*mIter][targetID];
+		if (p == 0 || p == 1) {
+			continue;
+		}
+		existingParentMinus += log(1 - p);
+		existingParentPlus += log(p);
+	}
+
+	return emptyNeighborhoodPriors[targetID] + existingParentPlus - existingParentMinus;
+}
+
+double
+SpeciesDataManager::getEdgeProb(int regID, int targetID)
+{
+	return edgePresenceProbs[regID][targetID];
+}
+
+double
+SpeciesDataManager::computePriors(vector<int>& regulatorList, double beta1, double beta2)
+{
+	emptyNeighborhoodPriors.clear();
+	edgePresenceProbs.clear();
+
+	VariableManager *varMgr = getVariableManager();
+	vector<Variable*>& variableSet = varMgr->getVariableSet();
+
+	double initialScore = 0;
+
+	for (int i = 0; i < variableSet.size(); i++) {
+		Variable *target = variableSet[i];
+		int targetID = target->getID();
+		double pll = potMgr->computeUnivariateLL(targetID);
+		double priorScore = computeTargetEdgePriors(targetID, regulatorList, beta1, beta2);
+		emptyNeighborhoodPriors[targetID] = priorScore;
+		SlimFactor *sFactor = getFactor(targetID);
+		sFactor->mbScore = pll + priorScore;
+		initialScore += pll + priorScore;
+	}
+
+	return initialScore;
+}
+
+double
+SpeciesDataManager::computeTargetEdgePriors(int targetID, vector<int>& regulatorList, double beta1, double beta2)
+{
+    VariableManager *vMgr = getVariableManager();
+    double neighborhoodPrior = 0;
+    for (int i = 0; i < regulatorList.size(); i++) {
+        int regID = regulatorList[i];
+        Variable *regulatorVar = vMgr->getVariable(regID);
+
+        // Confirm that the regulator exists in this species' dataset, and that it isnt the target.
+        if (regulatorVar == nullptr || regID == targetID) {
+            continue;
+        }
+
+        double initPrior = getEdgePrior(regID, targetID, beta1, beta2);
+        edgePresenceProbs[regID][targetID] = initPrior;
+        neighborhoodPrior += log(1 - initPrior);
+    }
+    return neighborhoodPrior;
+}
+
+double
+SpeciesDataManager::getEdgePrior(int tfID, int targetID, double beta1, double beta2)
+{
+    double motifweight = 0;
+
+    // Pull weight from the motif network, if it exists.
+    if (motifNetwork.find(tfID) != motifNetwork.end()) {
+        unordered_map<int, double> *values = motifNetwork[tfID];
+        if (values->find(targetID) != values->end()) {
+            motifweight = (*values)[targetID];
+        }
+    }
+
+    // prior probability between regulator j and target k as a logistic function
+    double fwt = motifweight * beta2;
+    double prior = 1 / (1 + exp(-1 * (beta1 + fwt)));
+
+    // Don't allow prior to be 1 or 0.
+    prior = (prior < 1e-6) ? 1e-6 : prior;
+    prior = (prior == 1) ? 1 - 1e-6 : prior;
+
+    return prior;
 }

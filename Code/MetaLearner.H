@@ -45,7 +45,7 @@ class MetaLearner
 		void showModelParameters();
 		void process_mem_usage(double& vm_usage, double& resident_set);
 		void precomputeEmptyGraphPrior();
-		double precomputePerSpeciesPrior(int specID, Variable* target, SpeciesDataManager* sdm, unordered_map<int, unordered_map<int, double>> &edgePresenceProb);
+		double precomputePerSpeciesPrior(Variable* target, SpeciesDataManager* sdm, unordered_map<int, unordered_map<int, double>> &edgePresenceProb);
 
 		vector<MetaMove> collectMoves();
 		void collectMovesForTarget(int targetID, vector<MetaMove>& moveSet);
@@ -55,7 +55,6 @@ class MetaLearner
 		bool findBestIndependentMove(int speciesID, int targetID, MetaMove& outMove);
 
 		void makeMoves(vector<MetaMove>& moveSet, double& scoreChange, double& priorChange);
-		double getEdgePrior(int tfID, int targetID, SpeciesDataManager*);
 		int dumpAllGraphs(int);
 
 		unordered_map<string,int> speciesNameIDMap;
@@ -68,8 +67,6 @@ class MetaLearner
 		vector<int> targetList;
 		vector<int> regulatorList;
 		vector<string> variableList;
-		vector<unordered_map<int, double>> varNeighborhoodPrior_PerSpecies;
-		vector<unordered_map<int, unordered_map<int, double>>> edgePresenceProb_PerSpecies;
 		double beta1;
 		double beta2;
 		bool INDEP;

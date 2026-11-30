@@ -188,11 +188,8 @@ void MetaLearner::initSpeciesData(string speciesName, string tableFileName, stri
     sprintf(foldOutputDirCmd, "mkdir -p %s", outputLoc.c_str());
     system(foldOutputDirCmd);
 
-    PotentialManager *potMgr = new PotentialManager;
-    potMgr->loadEvidenceFromTable(tableFileName, variableList);
-
     SpeciesDataManager *spMgr = new SpeciesDataManager;
-    spMgr->setPotentialManager(potMgr);
+    spMgr->initPotentialManager(tableFileName, variableList);
     spMgr->setOutputLoc(outputLoc.c_str());
     spMgr->setMotifNetwork(motifNetwork.c_str());
     speciesDataSet.push_back(spMgr);
@@ -200,25 +197,10 @@ void MetaLearner::initSpeciesData(string speciesName, string tableFileName, stri
     int datasetID = speciesDataSet.size() - 1;
     speciesNameIDMap[speciesName] = datasetID;
 
+    double speciesInitialScore = spMgr->computePriors(regulatorList, beta1, beta2);
+    initGlobalScore += speciesInitialScore;
+
     cout << datasetID << "=" << speciesName << " motifNetwork=" << motifNetwork << endl;
-
-    unordered_map<int, double> varNeighborhoodPrior;
-    unordered_map<int, unordered_map<int, double>> edgePresenceProb;
-
-    VariableManager *varMgr = potMgr->getVariableManager();
-    vector<Variable*>& variableSet = varMgr->getVariableSet();
-    for (int i = 0; i < variableSet.size(); i++) {
-        Variable *target = variableSet[i];
-        SlimFactor *sFactor = spMgr->getFactor(target->getID());
-        double pll = potMgr->computeUnivariateLL(sFactor->fId);
-        double priorScore = precomputePerSpeciesPrior(datasetID, target, spMgr, edgePresenceProb);
-        varNeighborhoodPrior[sFactor->fId] = priorScore;
-        sFactor->mbScore = pll + priorScore;
-        initGlobalScore = initGlobalScore + pll + priorScore;
-    }
-
-    varNeighborhoodPrior_PerSpecies.push_back(varNeighborhoodPrior);
-    edgePresenceProb_PerSpecies.push_back(edgePresenceProb);
 }
 
 void MetaLearner::start()
@@ -296,27 +278,6 @@ void MetaLearner::precomputeEmptyGraphPrior()
     }
 }
 
-double MetaLearner::precomputePerSpeciesPrior(int specID, Variable *target, SpeciesDataManager *sdm, unordered_map<int, unordered_map<int, double>> &edgePresenceProb)
-{
-    VariableManager *vMgr = sdm->getVariableManager();
-    int targetID = target->getID();
-    double neighborhoodPrior = 0;
-    for (int i = 0; i < regulatorList.size(); i++) {
-        int regID = regulatorList[i];
-        Variable *regulatorVar = vMgr->getVariable(regID);
-
-        // Confirm that the regulator exists in this species' dataset, and that it isnt the target.
-        if (regulatorVar == nullptr || regID == targetID) {
-            continue;
-        }
-
-        double initPrior = getEdgePrior(regID, targetID, sdm);
-        edgePresenceProb[regID][targetID] = initPrior;
-        neighborhoodPrior += log(1 - initPrior);
-    }
-    return neighborhoodPrior;
-}
-
 vector<MetaMove> MetaLearner::collectMoves()
 {
     vector<MetaMove> moveSet;
@@ -350,21 +311,7 @@ void MetaLearner::collectMovesForTarget(int targetID, vector<MetaMove>& moveSet)
             continue;
         }
 
-        unordered_map<int, double> &varNeighborhoodPrior = varNeighborhoodPrior_PerSpecies[specID];
-        unordered_map<int, unordered_map<int, double>> &edgePresenceProb = edgePresenceProb_PerSpecies[specID];
-
-        double existingParentPlus = 0;
-        double existingParentMinus = 0;
-        for (auto mIter = targetFactor->mergedMB.begin(); mIter != targetFactor->mergedMB.end(); mIter++) {
-            double p = edgePresenceProb[*mIter][targetFactor->fId];
-            if (p == 0 || p == 1) {
-                continue;
-            }
-            existingParentMinus += log(1 - p);
-            existingParentPlus += log(p);
-        }
-
-        double existingParentsPrior = varNeighborhoodPrior[targetFactor->fId] + existingParentPlus - existingParentMinus;
+        double existingParentsPrior = sdm->getExistingParentsPrior(targetID);
 
         // Collect the current set of parents
         vector<int> parentIDs;
@@ -398,13 +345,10 @@ void MetaLearner::collectMovesForTarget(int targetID, vector<MetaMove>& moveSet)
         potMgr->computeLLs(targetID, parentIDs, candidateParents, candidatePLLs);
 
         for (int regulatorID : candidateParents) {
-
-            double candidateEdgeProb = edgePresenceProb[regulatorID][targetFactor->fId];
+            double candidateEdgeProb = sdm->getEdgeProb(regulatorID, targetID);
             double candidatePrior = existingParentsPrior;
-            if (candidateEdgeProb != 0 && candidateEdgeProb != 1) {
-                candidatePrior += log(candidateEdgeProb);
-                candidatePrior -= log(1 - candidateEdgeProb);
-            }
+            candidatePrior += log(candidateEdgeProb);
+            candidatePrior -= log(1 - candidateEdgeProb);
 
             double newScore = candidatePLLs[regulatorID] + candidatePrior;
 
@@ -583,33 +527,17 @@ bool MetaLearner::findBestIndependentMove(int speciesID, int targetID, MetaMove&
     unordered_map<int, double> candidatePLLs;
     potMgr->computeLLs(targetID, parentIDs, candidateParents, candidatePLLs);
 
-    unordered_map<int, double> &varNeighborhoodPrior = varNeighborhoodPrior_PerSpecies[speciesID];
-    unordered_map<int, unordered_map<int, double>> &edgePresenceProb = edgePresenceProb_PerSpecies[speciesID];
-
-    double existingParentPlus = 0;
-    double existingParentMinus = 0;
-    for (auto mIter = targetFactor->mergedMB.begin(); mIter != targetFactor->mergedMB.end(); mIter++) {
-        double p = edgePresenceProb[*mIter][targetFactor->fId];
-        if (p == 0 || p == 1) {
-            continue;
-        }
-        existingParentMinus += log(1 - p);
-        existingParentPlus += log(p);
-    }
-
-    double existingParentsPrior = varNeighborhoodPrior[targetFactor->fId] + existingParentPlus - existingParentMinus;
+    double existingParentsPrior = sdm->getExistingParentsPrior(targetID);
 
     double bestScore = targetFactor->mbScore;
     int bestRegulatorID = -1;
 
     for (int regulatorID : candidateParents) {
 
-        double candidateEdgeProb = edgePresenceProb[regulatorID][targetFactor->fId];
+        double candidateEdgeProb = sdm->getEdgeProb(regulatorID, targetID);
         double candidatePrior = existingParentsPrior;
-        if (candidateEdgeProb != 0 && candidateEdgeProb != 1) {
-            candidatePrior += log(candidateEdgeProb);
-            candidatePrior -= log(1 - candidateEdgeProb);
-        }
+        candidatePrior += log(candidateEdgeProb);
+        candidatePrior -= log(1 - candidateEdgeProb);
 
         double newScore = candidatePLLs[regulatorID] + candidatePrior;
 
@@ -630,30 +558,6 @@ bool MetaLearner::findBestIndependentMove(int speciesID, int targetID, MetaMove&
     outMove.setScoreImprovement(bestScore - targetFactor->mbScore);
 
     return true;
-}
-
-double MetaLearner::getEdgePrior(int tfID, int targetID, SpeciesDataManager *sdm)
-{
-    double motifweight = 0;
-
-    // Pull weight from the motif network, if it exists.
-    unordered_map<int, unordered_map<int, double> *> &motifNetwork = sdm->getMotifNetwork();
-    if (motifNetwork.find(tfID) != motifNetwork.end()) {
-        unordered_map<int, double> *values = motifNetwork[tfID];
-        if (values->find(targetID) != values->end()) {
-            motifweight = (*values)[targetID];
-        }
-    }
-
-    // prior probability between regulator j and target k as a logistic function
-    double fwt = motifweight * beta2;
-    double prior = 1 / (1 + exp(-1 * (beta1 + fwt)));
-
-    // Don't allow prior to be 1 or 0.
-    prior = (prior < 1e-6) ? 1e-6 : prior;
-    prior = (prior == 1) ? 1 - 1e-6 : prior;
-
-    return prior;
 }
 
 void MetaLearner::makeMoves(vector<MetaMove>& moveSet, double& scoreChange, double& priorChange)

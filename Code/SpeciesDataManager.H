@@ -3,6 +3,7 @@
 
 #include <map>
 #include <string>
+#include <vector>
 using namespace std;
 
 class VariableManager;
@@ -13,20 +14,30 @@ class SpeciesDataManager
 	public:
 		~SpeciesDataManager();
 
-		void setPotentialManager(PotentialManager*);
+		void initPotentialManager(string fileName, const vector<string>& variableList);
 		void setOutputLoc(const char*);
 		void setMotifNetwork(const char*);
 
 		VariableManager* getVariableManager();
 		PotentialManager* getPotentialManager();
 		const char* getOutputLoc();
-		unordered_map<int,unordered_map<int,double>*>& getMotifNetwork();
 		SlimFactor* getFactor(int varID);
+
+		double computePriors(vector<int>& regulatorList, double beta1, double beta2);
+
+		double getExistingParentsPrior(int targetID);
+
+		double getEdgeProb(int regID, int targetID);
 
 	private:
 		PotentialManager* potMgr;
 		char outputLoc[1024];
 		unordered_map<int,unordered_map<int,double>*> motifNetwork;
 		unordered_map<int, SlimFactor*> factors;
+		unordered_map<int, double> emptyNeighborhoodPriors;
+		unordered_map<int, unordered_map<int, double>> edgePresenceProbs;
+
+		double computeTargetEdgePriors(int targetID, vector<int>& regulatorList, double beta1, double beta2);
+		double getEdgePrior(int tfID, int targetID, double beta1, double beta2);
 };
 #endif
