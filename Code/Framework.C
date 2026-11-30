@@ -29,15 +29,6 @@ using namespace std;
 #include "MetaLearner.H"
 #include "Framework.H"
 
-Framework::Framework()
-{
-    epsThreshold=-1;
-}
-
-Framework::~Framework()
-{
-}
-
 Error::ErrorCode
 Framework::init(int argc, char** argv)
 {

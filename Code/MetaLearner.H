@@ -74,6 +74,5 @@ class MetaLearner
 		double beta2;
 		bool INDEP;
 		double initGlobalScore;
-		double edgePresenceProb;
 };
 #endif

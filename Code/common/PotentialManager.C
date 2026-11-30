@@ -385,7 +385,6 @@ PotentialManager::computeJointLL(int dim, double determinant)
 double
 PotentialManager::computeUnivariateLL(int id)
 {
-    double mean = meanMat->getValue(id, 0);
     double variance = covMat->getValue(id, id);
     double pll = -0.5 * (sampleCount - 1.0) - 0.5 * log(2.0 * M_PI * variance) * sampleCount;
     return pll;
