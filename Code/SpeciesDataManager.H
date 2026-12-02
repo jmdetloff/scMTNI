@@ -17,6 +17,7 @@ class SpeciesDataManager
 		void initPotentialManager(string fileName, const vector<string>& variableList);
 		void setOutputLoc(const char*);
 		void setMotifNetwork(const char*);
+		void setModules(unordered_map<int, int>& modules);
 
 		VariableManager* getVariableManager();
 		PotentialManager* getPotentialManager();
@@ -36,6 +37,7 @@ class SpeciesDataManager
 		unordered_map<int, SlimFactor*> factors;
 		unordered_map<int, double> emptyNeighborhoodPriors;
 		unordered_map<int, unordered_map<int, double>> edgePresenceProbs;
+		unordered_map<int, int> modules;
 
 		double computeTargetEdgePriors(int targetID, vector<int>& regulatorList, double beta1, double beta2);
 		double getEdgePrior(int tfID, int targetID, double beta1, double beta2);

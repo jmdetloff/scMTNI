@@ -57,6 +57,12 @@ SpeciesDataManager::setOutputLoc(const char* aPtr)
 }
 
 void
+SpeciesDataManager::setModules(unordered_map<int, int>& inModules)
+{
+	modules = inModules;
+}
+
+void
 SpeciesDataManager::setMotifNetwork(const char* aPtr)
 {
 	VariableManager* varMgr = potMgr->getVariableManager();
@@ -203,6 +209,13 @@ SpeciesDataManager::computeTargetEdgePriors(int targetID, vector<int>& regulator
         }
 
         double initPrior = getEdgePrior(regID, targetID, beta1, beta2);
+
+		initPrior = 1 / (1 + exp(-1 * initPrior));
+
+		// Don't allow prior to be 1 or 0.
+		initPrior = (initPrior < 1e-6) ? 1e-6 : initPrior;
+		initPrior = (initPrior == 1) ? 1 - 1e-6 : initPrior;
+
         edgePresenceProbs[regID][targetID] = initPrior;
         neighborhoodPrior += log(1 - initPrior);
     }
@@ -222,13 +235,35 @@ SpeciesDataManager::getEdgePrior(int tfID, int targetID, double beta1, double be
         }
     }
 
-    // prior probability between regulator j and target k as a logistic function
     double fwt = motifweight * beta2;
-    double prior = 1 / (1 + exp(-1 * (beta1 + fwt)));
+	return beta1 + fwt;
+}
 
-    // Don't allow prior to be 1 or 0.
-    prior = (prior < 1e-6) ? 1e-6 : prior;
-    prior = (prior == 1) ? 1 - 1e-6 : prior;
+double
+SpeciesDataManager::getModuleContrib(int regID, int targetID)
+{
+	int moduleID = modules[targetID];
 
-    return prior;
+	auto degreeIter = moduleIndegree.find(moduleID);
+	if (degreeIter == moduleIndegree.end()) {
+		return 0;
+	}
+
+	unordered_map<string,int>* moddegree = degreeIter->second;
+
+	auto regIter = moddegree->find(tfName);
+	if(regIter == moddegree->end()) {
+		return 0;
+	}
+
+	int degree = regIter->second;
+	int regDegree = 0;
+
+	auto outDegreeIter = regulatorModuleOutdegree.find(tfName);
+	if(outDegreeIter != regulatorModuleOutdegree.end()) {
+		regDegree = outDegreeIter->second;
+	}
+
+	double contrib= ((double) degree) / ((double) regDegree);
+	return beta_motif * contrib;
 }

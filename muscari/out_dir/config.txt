@@ -1,0 +1,8 @@
+cluster8	/Users/groucho/projects/roylab/forks/scMTNI/muscari/out_dir/cluster8.eigvecs.matrix.txt
+cluster3	/Users/groucho/projects/roylab/forks/scMTNI/muscari/out_dir/cluster3.eigvecs.matrix.txt
+cluster2	/Users/groucho/projects/roylab/forks/scMTNI/muscari/out_dir/cluster2.eigvecs.matrix.txt
+cluster1	/Users/groucho/projects/roylab/forks/scMTNI/muscari/out_dir/cluster1.eigvecs.matrix.txt
+cluster6	/Users/groucho/projects/roylab/forks/scMTNI/muscari/out_dir/cluster6.eigvecs.matrix.txt
+cluster9	/Users/groucho/projects/roylab/forks/scMTNI/muscari/out_dir/cluster9.eigvecs.matrix.txt
+cluster10	/Users/groucho/projects/roylab/forks/scMTNI/muscari/out_dir/cluster10.eigvecs.matrix.txt
+cluster7	/Users/groucho/projects/roylab/forks/scMTNI/muscari/out_dir/cluster7.eigvecs.matrix.txt
